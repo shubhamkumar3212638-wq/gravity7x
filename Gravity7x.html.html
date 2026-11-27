@@ -1,0 +1,3510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GRAVITY 7X — India's Premier Luxury Influencer Marketing Agency. Connect • Influence • Grow. Every Move Creates Influence (हर चाल से बनता है प्रभाव)." />
+  <meta property="og:title" content="GRAVITY 7X — Every Move Creates Influence" />
+  <meta property="og:description" content="Where Brands Meet Their Universe. 1,450+ AI-Vetted Creators across 14+ Indian & Global Languages engineered for compounding 7X growth." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#07152E" />
+  <title>GRAVITY 7X — Every Move Creates Influence | Luxury Influencer Marketing Agency</title>
+  <style>
+    /* ==========================================================================
+       1. LUXURY ROYAL NAVY (#07152E) & METALLIC GOLD (#D4AF37) DESIGN TOKENS
+    ========================================================================== */
+    :root {
+      --navy-primary: #07152E;
+      --navy-midnight: #0B1F3A;
+      --navy-deep: #040C1B;
+      --navy-card: rgba(11, 31, 58, 0.82);
+      --gold-metallic: #D4AF37;
+      --gold-champagne: #F3E5AB;
+      --gold-amber: #B88E1E;
+      --border-gold: rgba(212, 175, 55, 0.32);
+      --border-gold-strong: rgba(243, 229, 171, 0.62);
+      --text-white: #F8FAFC;
+      --text-silver: #CBD5E1;
+      --text-muted: #94A3B8;
+      --emerald: #10B981;
+      --emerald-dark: #059669;
+      --font-serif: Georgia, 'Times New Roman', serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans Devanagari', Helvetica, Arial, sans-serif;
+      --shadow-luxury: 0 26px 64px rgba(2, 7, 18, 0.85);
+      --shadow-gold-glow: 0 12px 38px rgba(212, 175, 55, 0.25);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+      background-color: var(--navy-primary);
+      color: var(--text-white);
+      font-family: var(--font-sans);
+    }
+
+    body {
+      position: relative;
+      background-color: #07152E;
+      color: var(--text-white);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* GPU-composited fixed cosmic chessboard backdrop */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-color: #07152E;
+      background-image:
+        linear-gradient(45deg, rgba(212, 175, 55, 0.045) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(212, 175, 55, 0.045) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, rgba(212, 175, 55, 0.045) 75%),
+        linear-gradient(-45deg, transparent 75%, rgba(212, 175, 55, 0.045) 75%),
+        linear-gradient(rgba(212, 175, 55, 0.085) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(212, 175, 55, 0.085) 1px, transparent 1px),
+        radial-gradient(ellipse 85% 50% at 88% 8%, rgba(28, 72, 138, 0.36) 0%, transparent 65%),
+        radial-gradient(ellipse 75% 45% at 12% 48%, rgba(212, 175, 55, 0.09) 0%, transparent 60%),
+        linear-gradient(180deg, #07152E 0%, #0B1F3A 40%, #07152E 75%, #040C1B 100%);
+      background-size: 96px 96px, 96px 96px, 96px 96px, 96px 96px, 48px 48px, 48px 48px, 100% 100%, 100% 100%, 100% 100%;
+      background-position: 0 0, 0 48px, 48px -48px, -48px 0, 0 0, 0 0, 0 0, 0 0, 0 0;
+      transform: translateZ(0);
+      will-change: transform;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: var(--font-sans);
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding: 0 2.25rem;
+      }
+    }
+
+    /* ==========================================================================
+       2. SELF-CONTAINED HTML5 CANVAS UNIVERSE HERO SECTION
+    ========================================================================== */
+    #space-intro {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      min-height: 100vh;
+      min-height: 100svh;
+      padding-top: 82px;
+      background: radial-gradient(circle at 22% 24%, #0E2347 0%, #040B1A 55%, #020610 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      overflow: hidden;
+    }
+
+    #space-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      z-index: 1;
+      transform: translateZ(0);
+    }
+
+    .space-vignette {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 50% 46%, transparent 32%, rgba(2, 6, 16, 0.72) 100%),
+        linear-gradient(180deg, rgba(2, 6, 16, 0.55) 0%, transparent 25%, transparent 62%, rgba(2, 6, 16, 0.92) 100%);
+    }
+
+    .intro-center-stage {
+      position: relative;
+      z-index: 5;
+      max-width: 920px;
+      min-height: calc(52vh - 82px);
+      min-height: calc(52svh - 82px);
+      margin: 0 auto;
+      padding: 0 1.35rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .intro-kicker-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.48rem 1.15rem;
+      border-radius: 999px;
+      background: rgba(7, 21, 46, 0.82);
+      border: 1px solid var(--border-gold-strong);
+      color: var(--gold-champagne);
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.65);
+    }
+
+    .pulse-star {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold-metallic);
+      box-shadow: 0 0 12px var(--gold-champagne);
+      animation: pulseGlow 1.8s infinite ease-in-out;
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.45); opacity: 0.45; }
+    }
+
+    .intro-main-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 4vw, 3.1rem);
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      line-height: 1.15;
+      text-transform: uppercase;
+      background: linear-gradient(135deg, #FFFFFF 0%, #F3E5AB 50%, #D4AF37 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1.1rem;
+    }
+
+    /* ==========================================================================
+       3. GENTLE IN-PLACE ENTRANCE ANIMATION
+    ========================================================================== */
+    @keyframes gentleFadeRise {
+      0% {
+        opacity: 0;
+        transform: translate3d(0, 14px, 0);
+      }
+      100% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+      }
+    }
+
+    .gravity-drop {
+      opacity: 1;
+    }
+
+    .gravity-drop.is-visible {
+      animation: gentleFadeRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .delay-1 { animation-delay: 0.06s; }
+    .delay-2 { animation-delay: 0.12s; }
+    .delay-3 { animation-delay: 0.18s; }
+    .delay-4 { animation-delay: 0.24s; }
+
+    /* ==========================================================================
+       4. SHARED TYPOGRAPHY, BUTTONS & FIXED ROYAL NAVY GLASS NAVBAR
+    ========================================================================== */
+    .serif-display {
+      font-family: var(--font-serif);
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 55%, #B88E1E 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.45rem 1.1rem;
+      border-radius: 999px;
+      background: transparent;
+      border: 1px solid var(--border-gold-strong);
+      color: var(--gold-champagne);
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .section-header {
+      max-width: 820px;
+      margin: 0 auto 3.5rem;
+      text-align: center;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 3.8vw, 3rem);
+      font-weight: 700;
+      line-height: 1.18;
+      letter-spacing: 0.03em;
+      margin-top: 1rem;
+      margin-bottom: 0.9rem;
+      color: var(--text-white);
+    }
+
+    .section-subtitle {
+      font-size: clamp(0.98rem, 1.4vw, 1.12rem);
+      color: var(--text-silver);
+      line-height: 1.75;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      padding: 0.92rem 1.65rem;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: 0.03em;
+      border: 1px solid transparent;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .btn:hover {
+      transform: translate3d(0, -2px, 0);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 52%, #B88E1E 100%);
+      color: #07152E;
+      font-weight: 800;
+      box-shadow: 0 10px 30px rgba(212, 175, 55, 0.32);
+    }
+
+    .btn-glass {
+      background: rgba(11, 31, 58, 0.78);
+      color: var(--text-white);
+      border-color: var(--border-gold-strong);
+    }
+
+    .btn-glass:hover {
+      background: rgba(18, 49, 90, 0.92);
+      border-color: var(--gold-champagne);
+    }
+
+    .btn-whatsapp {
+      background: var(--emerald);
+      color: #FFFFFF;
+      box-shadow: 0 10px 26px rgba(16, 185, 129, 0.28);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--emerald-dark);
+    }
+
+    /* Fixed Royal Navy Glass Navbar */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 120;
+      background: rgba(4, 12, 27, 0.78);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.18);
+      transform: translateZ(0);
+    }
+
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 82px;
+      gap: 1rem;
+    }
+
+    .brand-logo-link {
+      display: inline-flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .brand-logo-png {
+      height: 46px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+
+    @media (min-width: 640px) {
+      .brand-logo-png {
+        height: 52px;
+      }
+    }
+
+    .nav-menu {
+      display: none;
+      align-items: center;
+      gap: 1.55rem;
+    }
+
+    @media (min-width: 1120px) {
+      .nav-menu {
+        display: flex;
+      }
+    }
+
+    .nav-menu a {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-silver);
+      letter-spacing: 0.04em;
+      transition: color 0.2s ease;
+    }
+
+    .nav-menu a:hover {
+      color: var(--gold-champagne);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .nav-campaign-btn {
+      display: none;
+      padding: 0.62rem 1.15rem;
+      font-size: 0.82rem;
+    }
+
+    @media (min-width: 720px) {
+      .nav-campaign-btn {
+        display: inline-flex;
+      }
+    }
+
+    .mobile-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: transparent;
+      border: 1px solid var(--border-gold);
+      color: var(--gold-champagne);
+      font-size: 1.2rem;
+    }
+
+    @media (min-width: 1120px) {
+      .mobile-toggle {
+        display: none;
+      }
+    }
+
+    .mobile-drawer {
+      display: none;
+      background: rgba(4, 12, 27, 0.96);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+      padding: 1rem 1.25rem 1.5rem;
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-drawer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      margin-bottom: 1rem;
+    }
+
+    .mobile-drawer-links a {
+      padding: 0.78rem 1rem;
+      border-radius: 12px;
+      font-weight: 600;
+      color: var(--text-white);
+    }
+
+    .mobile-drawer-links a:hover {
+      background: rgba(212, 175, 55, 0.16);
+      color: var(--gold-champagne);
+    }
+
+    /* ==========================================================================
+       5. HERO SECTION & OBSIDIAN CHESS PIECE SHOWCASE
+    ========================================================================== */
+    .hero-section {
+      position: relative;
+      padding: 4rem 0 5.5rem;
+      overflow: hidden;
+    }
+
+    @media (min-width: 1024px) {
+      .hero-section {
+        padding: 5.25rem 0 6.5rem;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3.25rem;
+      align-items: center;
+    }
+
+    @media (min-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1.06fr 0.94fr;
+        gap: 3.5rem;
+      }
+    }
+
+    .hero-headline {
+      font-family: var(--font-serif);
+      font-size: clamp(2.15rem, 4.4vw, 3.85rem);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: 0.02em;
+      margin-top: 1.15rem;
+      margin-bottom: 1.25rem;
+      color: var(--text-white);
+    }
+
+    .hero-hindi-banner {
+      display: inline-block;
+      font-family: var(--font-sans);
+      font-size: clamp(1.05rem, 1.8vw, 1.32rem);
+      font-weight: 800;
+      color: var(--gold-champagne);
+      margin-top: 0.45rem;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-subheading {
+      font-size: clamp(1rem, 1.45vw, 1.16rem);
+      color: var(--text-silver);
+      line-height: 1.76;
+      max-width: 610px;
+      margin-bottom: 2.15rem;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-bottom: 2.65rem;
+    }
+
+    .hero-telemetry-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.9rem;
+      padding-top: 1.75rem;
+    }
+
+    .telemetry-card {
+      background: rgba(7, 21, 46, 0.42);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 16px;
+      padding: 0.95rem 1rem;
+    }
+
+    .telemetry-val {
+      font-family: var(--font-serif);
+      font-size: clamp(1.25rem, 2.2vw, 1.85rem);
+      font-weight: 700;
+      color: var(--gold-champagne);
+      line-height: 1.15;
+    }
+
+    .telemetry-lbl {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-silver);
+      margin-top: 0.28rem;
+    }
+
+    .chess-showcase-card {
+      position: relative;
+      border-radius: 28px;
+      background: rgba(7, 21, 46, 0.52);
+      border: 1.5px solid var(--border-gold-strong);
+      box-shadow: 0 18px 44px rgba(2, 7, 18, 0.55), var(--shadow-gold-glow);
+      overflow: hidden;
+      transform-style: preserve-3d;
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .chess-card-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.95rem 1.4rem;
+      background: rgba(4, 12, 27, 0.65);
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .chess-card-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-champagne);
+    }
+
+    .chess-hindi-chip {
+      padding: 0.28rem 0.8rem;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid var(--border-gold-strong);
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--gold-champagne);
+    }
+
+    .chess-svg-stage {
+      position: relative;
+      width: 100%;
+      background: #030916;
+      overflow: hidden;
+    }
+
+    .chess-photo-img {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      opacity: 0.92;
+      filter: contrast(1.18) brightness(0.88);
+      transform: translateZ(0);
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
+    }
+
+    .chess-showcase-card:hover .chess-photo-img {
+      transform: scale3d(1.04, 1.04, 1);
+      opacity: 1;
+    }
+
+    .chess-photo-overlay {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 50% 35%, rgba(212, 175, 55, 0.14) 0%, transparent 65%),
+        linear-gradient(180deg, rgba(4, 12, 27, 0.35) 0%, transparent 30%, transparent 70%, rgba(4, 12, 27, 0.72) 100%);
+    }
+
+    .chess-photo-hud {
+      position: absolute;
+      top: 14px;
+      left: 18px;
+      right: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-champagne);
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+    }
+
+    .chess-card-footer {
+      padding: 1.3rem 1.5rem 1.45rem;
+      background: rgba(7, 21, 46, 0.62);
+      border-top: 1px solid var(--border-gold);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+
+    .chess-stage-caption {
+      font-size: 0.86rem;
+      color: var(--text-silver);
+      max-width: 345px;
+      line-height: 1.55;
+    }
+
+    .roas-pill {
+      padding: 0.4rem 0.95rem;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.18);
+      border: 1px solid var(--border-gold-strong);
+      color: var(--gold-champagne);
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* ==========================================================================
+       6. SECTION A — THE GRANDMASTER CHESS STRATEGY (3 PHASES WITH BILINGUAL TITLES)
+    ========================================================================== */
+    .section-block {
+      padding: 5.5rem 0;
+      position: relative;
+      background: transparent;
+      content-visibility: auto;
+      contain-intrinsic-size: auto 680px;
+    }
+
+    .strategy-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.85rem;
+    }
+
+    @media (min-width: 960px) {
+      .strategy-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .strategy-card {
+      background: rgba(7, 21, 46, 0.44);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 18px 44px rgba(2, 7, 18, 0.4);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease;
+    }
+
+    .strategy-card:hover {
+      transform: translate3d(0, -6px, 0);
+      border-color: var(--gold-champagne);
+    }
+
+    .strategy-card.featured-phase {
+      border: 1.5px solid var(--gold-metallic);
+      background: linear-gradient(180deg, rgba(18, 49, 92, 0.9) 0%, rgba(11, 31, 58, 0.86) 100%);
+    }
+
+    .strategy-art-banner {
+      position: relative;
+      width: 100%;
+      height: 195px;
+      background: #030916;
+      border-bottom: 1px solid var(--border-gold);
+      overflow: hidden;
+    }
+
+    .strategy-photo-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      filter: contrast(1.2) brightness(0.82);
+      transform: translateZ(0);
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .strategy-card:hover .strategy-photo-img {
+      transform: scale3d(1.06, 1.06, 1);
+    }
+
+    .strategy-photo-overlay {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(180deg, rgba(4, 12, 27, 0.76) 0%, rgba(4, 12, 27, 0.18) 50%, rgba(4, 12, 27, 0.88) 100%);
+    }
+
+    .strategy-phase-badge {
+      position: absolute;
+      top: 14px;
+      left: 16px;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(4, 12, 27, 0.88);
+      border: 1px solid var(--border-gold-strong);
+      color: var(--gold-champagne);
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .strategy-card-body {
+      padding: 1.7rem 1.75rem 1.95rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+
+    .strategy-hindi-sub {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: var(--gold-champagne);
+      margin-bottom: 0.45rem;
+    }
+
+    .strategy-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-white);
+      margin-bottom: 0.75rem;
+      line-height: 1.3;
+    }
+
+    .strategy-card p {
+      font-size: 0.93rem;
+      color: var(--text-silver);
+      line-height: 1.7;
+      margin-bottom: 1.45rem;
+    }
+
+    .strategy-checklist {
+      list-style: none;
+      padding-top: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.62rem;
+    }
+
+    .strategy-checklist li {
+      display: flex;
+      align-items: center;
+      gap: 0.62rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-white);
+    }
+
+    .gold-bullet {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: rgba(212, 175, 55, 0.2);
+      border: 1px solid var(--border-gold-strong);
+      color: var(--gold-champagne);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.65rem;
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       7. SECTION B — 360° INFLUENCER MARKETING ARCHITECTURE (INTERACTIVE TABS)
+    ========================================================================== */
+    .arch-tabs-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-bottom: 2.75rem;
+    }
+
+    .arch-tab-btn {
+      padding: 0.85rem 1.4rem;
+      border-radius: 14px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      background: rgba(7, 21, 46, 0.45);
+      color: var(--text-silver);
+      border: 1px solid var(--border-gold);
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), color 0.22s ease, border-color 0.22s ease;
+    }
+
+    .arch-tab-btn:hover {
+      color: var(--text-white);
+      border-color: var(--gold-champagne);
+      transform: translate3d(0, -2px, 0);
+    }
+
+    .arch-tab-btn.active {
+      background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 52%, #B88E1E 100%);
+      color: #07152E;
+      font-weight: 800;
+      border-color: transparent;
+      box-shadow: 0 10px 28px rgba(212, 175, 55, 0.3);
+    }
+
+    .arch-panel {
+      display: none;
+    }
+
+    .arch-panel.active {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .arch-card {
+      background: rgba(7, 21, 46, 0.42);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      border-radius: 22px;
+      padding: 1.65rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
+    }
+
+    .arch-card:hover {
+      transform: translate3d(0, -4px, 0);
+      border-color: var(--gold-champagne);
+    }
+
+    .arch-kicker {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 0.3rem 0.78rem;
+      border-radius: 8px;
+      background: rgba(212, 175, 55, 0.16);
+      border: 1px solid rgba(212, 175, 55, 0.36);
+      color: var(--gold-champagne);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 0.9rem;
+    }
+
+    .arch-card h3 {
+      font-size: 1.14rem;
+      font-weight: 700;
+      color: var(--text-white);
+      margin-bottom: 0.58rem;
+    }
+
+    .arch-card p {
+      font-size: 0.9rem;
+      color: var(--text-silver);
+      line-height: 1.65;
+    }
+
+    .arch-outcome {
+      margin-top: 1.1rem;
+      padding-top: 0.85rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #34D399;
+    }
+
+    /* ==========================================================================
+       8. SECTION C — PAN-INDIA & GLOBAL 14-LANGUAGE CREATOR UNIVERSE
+    ========================================================================== */
+    .lang-universe-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.9rem;
+    }
+
+    @media (min-width: 640px) {
+      .lang-universe-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .lang-universe-grid {
+        grid-template-columns: repeat(7, 1fr);
+      }
+    }
+
+    .lang-node {
+      background: rgba(7, 21, 46, 0.42);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      border-radius: 18px;
+      padding: 1.2rem 0.8rem;
+      text-align: center;
+      color: var(--text-white);
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, background-color 0.22s ease;
+    }
+
+    .lang-node:hover,
+    .lang-node.active {
+      transform: translate3d(0, -4px, 0);
+      border-color: var(--gold-champagne);
+      background: rgba(212, 175, 55, 0.14);
+    }
+
+    .lang-node.active {
+      border-width: 1.5px;
+    }
+
+    .lang-script {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--gold-champagne);
+      margin-bottom: 0.26rem;
+    }
+
+    .lang-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-white);
+    }
+
+    .lang-pool {
+      font-size: 0.74rem;
+      color: var(--text-silver);
+      margin-top: 0.22rem;
+    }
+
+    .lang-intel-banner {
+      margin-top: 2rem;
+      background: rgba(7, 21, 46, 0.52);
+      border: 1.5px solid var(--border-gold-strong);
+      border-radius: 22px;
+      padding: 1.7rem 1.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.35rem;
+      box-shadow: 0 18px 44px rgba(2, 7, 18, 0.45);
+    }
+
+    /* ==========================================================================
+       9. SECTION D — 8-BRAND CAMPAIGN PLAYBOOKS SLIDE DECK
+    ========================================================================== */
+    .deck-controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .brand-pills-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .brand-pill-btn {
+      padding: 0.62rem 1.15rem;
+      border-radius: 999px;
+      background: rgba(7, 21, 46, 0.55);
+      border: 1px solid var(--border-gold);
+      color: var(--text-silver);
+      font-size: 0.82rem;
+      font-weight: 700;
+      transition: all 0.22s ease;
+    }
+
+    .brand-pill-btn:hover {
+      color: var(--text-white);
+      border-color: var(--gold-champagne);
+    }
+
+    .brand-pill-btn.active {
+      background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 52%, #B88E1E 100%);
+      color: #07152E;
+      font-weight: 800;
+      border-color: transparent;
+      box-shadow: 0 8px 24px rgba(212, 175, 55, 0.28);
+    }
+
+    .deck-nav-btns {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .deck-nav-btn {
+      padding: 0.6rem 1.05rem;
+      border-radius: 12px;
+      background: rgba(11, 31, 58, 0.85);
+      border: 1px solid var(--border-gold-strong);
+      color: var(--gold-champagne);
+      font-size: 0.82rem;
+      font-weight: 700;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .deck-nav-btn:hover {
+      background: rgba(212, 175, 55, 0.16);
+      transform: translate3d(0, -2px, 0);
+    }
+
+    .playbook-slide-card {
+      display: grid;
+      grid-template-columns: 1fr;
+      background: rgba(7, 21, 46, 0.52);
+      border: 1.5px solid var(--border-gold-strong);
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow: var(--shadow-luxury);
+    }
+
+    @media (min-width: 900px) {
+      .playbook-slide-card {
+        grid-template-columns: 0.82fr 1.18fr;
+      }
+    }
+
+    .slide-left-dossier {
+      position: relative;
+      padding: 2.1rem;
+      background: linear-gradient(160deg, rgba(16, 44, 88, 0.9) 0%, rgba(4, 12, 27, 0.95) 100%);
+      border-bottom: 1px solid var(--border-gold);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2rem;
+      overflow: hidden;
+    }
+
+    @media (min-width: 900px) {
+      .slide-left-dossier {
+        padding: 2.55rem;
+        border-bottom: none;
+        border-right: 1px solid var(--border-gold);
+      }
+    }
+
+    .slide-chess-watermark {
+      position: absolute;
+      right: 14px;
+      bottom: -18px;
+      font-size: 9.5rem;
+      line-height: 1;
+      color: rgba(212, 175, 55, 0.09);
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .slide-sector-badge {
+      display: inline-block;
+      padding: 0.34rem 0.85rem;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 52%, #B88E1E 100%);
+      color: #07152E;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 0.85rem;
+    }
+
+    .slide-brand-name {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text-white);
+      letter-spacing: 0.03em;
+    }
+
+    .slide-gambit-name {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--gold-champagne);
+      margin-top: 0.4rem;
+    }
+
+    .slide-lang-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.65rem;
+    }
+
+    .slide-lang-chips span {
+      padding: 0.3rem 0.7rem;
+      border-radius: 8px;
+      background: rgba(11, 31, 58, 0.92);
+      border: 1px solid var(--border-gold);
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-white);
+    }
+
+    .slide-right-strategy {
+      padding: 2.1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.7rem;
+    }
+
+    @media (min-width: 768px) {
+      .slide-right-strategy {
+        padding: 2.55rem;
+      }
+    }
+
+    .slide-format-pill {
+      display: inline-block;
+      padding: 0.38rem 0.9rem;
+      border-radius: 10px;
+      background: rgba(212, 175, 55, 0.16);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-champagne);
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+    }
+
+    .slide-title-main {
+      font-family: var(--font-serif);
+      font-size: clamp(1.3rem, 2.3vw, 1.75rem);
+      font-weight: 700;
+      line-height: 1.28;
+      color: var(--text-white);
+      margin-bottom: 0.85rem;
+    }
+
+    .slide-summary-text {
+      font-size: 0.95rem;
+      color: var(--text-silver);
+      line-height: 1.75;
+    }
+
+    .slide-metrics-trio {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.85rem;
+    }
+
+    .slide-metric-box {
+      background: rgba(7, 21, 46, 0.42);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      border-radius: 16px;
+      padding: 1rem;
+    }
+
+    .slide-metric-val {
+      font-family: var(--font-serif);
+      font-size: clamp(1.15rem, 2vw, 1.55rem);
+      font-weight: 700;
+      color: var(--gold-champagne);
+    }
+
+    .slide-metric-lbl {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-silver);
+      margin-top: 0.25rem;
+    }
+
+    .deck-status-strip {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       10. SECTION E — INTERACTIVE 7X CAMPAIGN ROI ESTIMATOR
+    ========================================================================== */
+    .estimator-panel {
+      background: rgba(7, 21, 46, 0.48);
+      border: 1.5px solid var(--border-gold-strong);
+      border-radius: 28px;
+      padding: 2rem;
+      box-shadow: 0 18px 44px rgba(2, 7, 18, 0.45);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.35rem;
+    }
+
+    @media (min-width: 960px) {
+      .estimator-panel {
+        grid-template-columns: 1.05fr 0.95fr;
+        padding: 2.85rem;
+      }
+    }
+
+    .budget-header-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .budget-amount-display {
+      font-family: var(--font-serif);
+      font-size: clamp(1.7rem, 3vw, 2.35rem);
+      font-weight: 700;
+      color: var(--gold-champagne);
+    }
+
+    input[type="range"] {
+      -webkit-appearance: none;
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: #133160;
+      outline: none;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 100%);
+      border: 3px solid #07152E;
+      box-shadow: 0 0 18px rgba(243, 229, 171, 0.7);
+      cursor: pointer;
+    }
+
+    .tier-selector-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+      margin-top: 0.85rem;
+    }
+
+    .tier-choice-btn {
+      padding: 0.95rem 0.75rem;
+      border-radius: 16px;
+      text-align: left;
+      background: rgba(7, 21, 46, 0.42);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      color: var(--text-white);
+      transition: all 0.2s ease;
+    }
+
+    .tier-choice-btn.active {
+      background: linear-gradient(135deg, rgba(243, 229, 171, 0.2) 0%, rgba(212, 175, 55, 0.14) 100%);
+      border: 1.5px solid var(--gold-champagne);
+    }
+
+    .tier-choice-tag {
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-champagne);
+    }
+
+    .tier-choice-name {
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-top: 0.2rem;
+    }
+
+    .estimator-metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    .est-metric-tile {
+      background: rgba(7, 21, 46, 0.42);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      border-radius: 20px;
+      padding: 1.3rem;
+    }
+
+    .est-tile-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-silver);
+    }
+
+    .est-tile-value {
+      font-family: var(--font-serif);
+      font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+      font-weight: 700;
+      color: var(--gold-champagne);
+      margin-top: 0.35rem;
+    }
+
+    /* ==========================================================================
+       11. SECTION F — DIRECT COMMAND & CONTACT HUB + BRIEF BUILDER
+    ========================================================================== */
+    .command-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.85rem;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .channels-hub-card {
+      background: rgba(7, 21, 46, 0.48);
+      border: 1.5px solid var(--border-gold-strong);
+      border-radius: 28px;
+      padding: 1.85rem 2rem;
+      box-shadow: 0 18px 44px rgba(2, 7, 18, 0.45);
+    }
+
+    .channels-hub-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.9rem;
+      margin-top: 1.25rem;
+    }
+
+    @media (min-width: 640px) {
+      .channels-hub-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 960px) {
+      .channels-hub-grid {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    .channel-link-tile {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.55rem;
+      padding: 1.1rem 1.05rem;
+      border-radius: 18px;
+      background: rgba(11, 31, 58, 0.84);
+      border: 1px solid var(--border-gold);
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, background-color 0.22s ease;
+    }
+
+    .channel-link-tile:hover {
+      transform: translate3d(0, -4px, 0);
+      border-color: var(--gold-champagne);
+      background: rgba(212, 175, 55, 0.14);
+    }
+
+    .channel-icon-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(4, 12, 27, 0.78);
+      border: 1px solid var(--border-gold);
+    }
+
+    .channel-icon-badge svg {
+      width: 20px;
+      height: 20px;
+      display: block;
+    }
+
+    .channel-tile-title {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--text-white);
+    }
+
+    .channel-tile-handle {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-silver);
+      word-break: break-word;
+    }
+
+    .brief-form-card {
+      background: rgba(7, 21, 46, 0.48);
+      border: 1.5px solid var(--border-gold-strong);
+      border-radius: 28px;
+      padding: 2rem;
+      box-shadow: 0 18px 44px rgba(2, 7, 18, 0.45);
+    }
+
+    @media (min-width: 768px) {
+      .brief-form-card {
+        padding: 2.5rem;
+      }
+    }
+
+    .form-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1.05rem;
+      margin-top: 1.35rem;
+    }
+
+    .form-two-col {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    @media (min-width: 640px) {
+      .form-two-col {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .field-label {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-silver);
+      margin-bottom: 0.42rem;
+    }
+
+    .field-input {
+      width: 100%;
+      padding: 0.85rem 1rem;
+      border-radius: 14px;
+      background: rgba(4, 12, 27, 0.65);
+      border: 1px solid rgba(212, 175, 55, 0.32);
+      color: var(--text-white);
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .field-input:focus {
+      border-color: var(--gold-champagne);
+    }
+
+    /* ==========================================================================
+       12. FOOTER & TOAST NOTIFICATION
+    ========================================================================== */
+    .site-footer {
+      background: transparent;
+      padding: 3.5rem 0 4rem;
+      content-visibility: auto;
+      contain-intrinsic-size: auto 240px;
+    }
+
+    .footer-main-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.75rem;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.14);
+    }
+
+    .footer-social-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .footer-social-link {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(11, 31, 58, 0.88);
+      border: 1px solid var(--border-gold);
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, background-color 0.22s ease;
+    }
+
+    .footer-social-link:hover {
+      transform: translate3d(0, -3px, 0) scale(1.05);
+      border-color: var(--gold-champagne);
+      background: rgba(212, 175, 55, 0.18);
+    }
+
+    .footer-social-link svg {
+      width: 20px;
+      height: 20px;
+      display: block;
+    }
+
+    .footer-copyright {
+      margin-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .luxury-toast {
+      position: fixed;
+      bottom: 5rem;
+      left: 50%;
+      transform: translate3d(-50%, 16px, 0);
+      z-index: 10001;
+      padding: 0.85rem 1.45rem;
+      border-radius: 14px;
+      background: #0B1F3A;
+      border: 1.5px solid var(--gold-champagne);
+      color: var(--text-white);
+      font-size: 0.88rem;
+      font-weight: 700;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .luxury-toast.show {
+      opacity: 1;
+      transform: translate3d(-50%, 0, 0);
+    }
+
+    /* ==========================================================================
+       13. ACCESSIBILITY & REDUCED-MOTION SUPPORT
+    ========================================================================== */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .pulse-star,
+      .gravity-drop.is-visible {
+        animation: none !important;
+      }
+
+      .btn,
+      .chess-showcase-card,
+      .chess-photo-img,
+      .strategy-card,
+      .strategy-photo-img,
+      .arch-tab-btn,
+      .arch-card,
+      .lang-node,
+      .brand-pill-btn,
+      .deck-nav-btn,
+      .channel-link-tile,
+      .footer-social-link,
+      .luxury-toast {
+        transition: none !important;
+      }
+
+      .btn:hover,
+      .strategy-card:hover,
+      .arch-tab-btn:hover,
+      .arch-card:hover,
+      .lang-node:hover,
+      .lang-node.active,
+      .deck-nav-btn:hover,
+      .channel-link-tile:hover,
+      .footer-social-link:hover {
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Luxury Toast Notification -->
+  <div id="luxury-toast" class="luxury-toast" role="status" aria-live="polite"></div>
+
+  <!-- ========================================================================
+       FIXED ROYAL NAVY GLASS NAVBAR
+  ========================================================================= -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#hero-top" class="brand-logo-link" aria-label="Gravity 7X — Connect, Influence, Grow">
+        <img class="brand-logo-png gravity7x-logo-img" alt="Gravity 7X — Connect • Influence • Grow" width="225" height="52" />
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="#strategy">Chess Strategy</a>
+        <a href="#architecture">360° Ecosystem</a>
+        <a href="#languages">14+ Languages</a>
+        <a href="#playbooks">Brand Playbooks</a>
+        <a href="#estimator">7X ROI Calculator</a>
+        <a href="#contact">Contact Hub</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-gold nav-campaign-btn">Launch Campaign</a>
+        <button id="mobile-toggle" type="button" class="mobile-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open Menu">
+          &#9776;
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <div class="mobile-drawer-links">
+        <a href="#strategy" class="drawer-link">Grandmaster Chess Strategy</a>
+        <a href="#architecture" class="drawer-link">360° Influencer Ecosystem</a>
+        <a href="#languages" class="drawer-link">14+ Languages Matrix</a>
+        <a href="#playbooks" class="drawer-link">8-Brand Campaign Playbooks</a>
+        <a href="#estimator" class="drawer-link">Live 7X ROI Calculator</a>
+        <a href="#contact" class="drawer-link">Direct Contact Hub</a>
+      </div>
+      <a href="https://wa.me/918521422294?text=Hi%20Gravity%207X%2C%20I%20would%20like%20to%20launch%20an%20influencer%20marketing%20campaign."
+         target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" style="width:100%;display:inline-flex;align-items:center;justify-content:center;gap:0.55rem;">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.88 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+        <span>WhatsApp Direct (+91 85214 22294)</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       1. SELF-CONTAINED HTML5 CANVAS UNIVERSE HERO (SOLAR SYSTEM, EARTH, MOON, SUN)
+  ========================================================================= -->
+  <section id="space-intro" aria-label="Gravity 7X Space Introduction">
+    <canvas id="space-canvas"></canvas>
+    <div class="space-vignette" aria-hidden="true"></div>
+
+    <div class="intro-center-stage">
+      <div class="intro-kicker-pill">
+        <span class="pulse-star"></span>
+        <span>हर चाल से बनता है प्रभाव &bull; INDIA'S PREMIER INFLUENCER MARKETING UNIVERSE</span>
+      </div>
+
+      <h1 class="intro-main-title">
+        WHERE BRANDS MEET THEIR UNIVERSE.
+      </h1>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       2. MAIN HOMEPAGE HERO SECTION (ROYAL NAVY + METALLIC GOLD CHESS VISUALS)
+  ========================================================================= -->
+  <main id="hero-top">
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <!-- Left Column: Bilingual Headline + CTAs + Telemetry -->
+        <div class="gravity-drop">
+          <span class="eyebrow-pill">
+            &#9812; Where Brands Meet Their Universe &bull; हर चाल से बनता है प्रभाव
+          </span>
+
+          <h2 class="hero-headline">
+            EVERY MOVE CREATES <span class="gold-gradient-text">INFLUENCE</span>
+            <span class="hero-hindi-banner">&mdash; हर चाल से बनता है प्रभाव</span>
+          </h2>
+
+          <p class="hero-subheading">
+            <strong>असली कहानियाँ, असली विश्वास (Real Stories, Real Trust).</strong> We connect ambitious brands with India’s most trusted creators, regional voices, and cultural conversations that move markets &mdash; engineered for compounding 7X growth.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#contact" class="btn btn-gold">
+              Launch Your Campaign
+            </a>
+            <a href="#playbooks" class="btn btn-glass">
+              Explore The Playbook
+            </a>
+          </div>
+
+          <div class="hero-telemetry-grid">
+            <div class="telemetry-card">
+              <div class="telemetry-val">1,450+</div>
+              <div class="telemetry-lbl">AI-Vetted Creators</div>
+            </div>
+            <div class="telemetry-card">
+              <div class="telemetry-val">14+ Langs</div>
+              <div class="telemetry-lbl">कश्मीर से कन्याकुमारी तक</div>
+            </div>
+            <div class="telemetry-card">
+              <div class="telemetry-val">7.0X ROAS</div>
+              <div class="telemetry-lbl">Target Return Matrix</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Dark Realistic Obsidian Luxury Chess Pieces on Dark Studio Chessboard -->
+        <div class="gravity-drop delay-2">
+          <div id="hero-chess-card" class="chess-showcase-card">
+            <div class="chess-card-topbar">
+              <span class="chess-card-title">
+                <span class="pulse-star"></span>
+                <span>ROYAL BOARD &bull; KING, QUEEN &amp; KNIGHT</span>
+              </span>
+              <span class="chess-hindi-chip">रणनीति &bull; प्रभाव &bull; विजय</span>
+            </div>
+
+            <div class="chess-svg-stage">
+              <img
+                id="hero-chess-photo"
+                src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=1200&q=85"
+                alt="Dark Realistic Obsidian Luxury Chess Pieces on Dark Studio Chessboard"
+                class="chess-photo-img"
+                decoding="async"
+                fetchpriority="high"
+                onerror="this.onerror=null;this.src='https://placehold.co/1200x780/07152E/D4AF37?text=GRAVITY+7X+%E2%80%A2+ROYAL+CHESSBOARD';"
+              />
+              <div class="chess-photo-overlay" aria-hidden="true"></div>
+              <div class="chess-photo-hud" aria-hidden="true">
+                <span>GRAVITY 7X GRANDMASTER EDITION</span>
+                <span>BHARAT &bull; GLOBAL</span>
+              </div>
+            </div>
+
+            <div class="chess-card-footer">
+              <p class="chess-stage-caption">
+                Sovereign brand authority paired with agile creator velocity &mdash; हर चाल से बनता है प्रभाव.
+              </p>
+              <span class="roas-pill">Checkmate 7X ROI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. SECTION A — THE GRANDMASTER CHESS STRATEGY (3 PHASES + HINDI TITLES)
+    ======================================================================= -->
+    <section id="strategy" class="section-block">
+      <div class="container">
+        <div class="section-header gravity-drop">
+          <span class="eyebrow-pill">The Grandmaster Playbook &bull; शतरंज की सटीक चाल</span>
+          <h2 class="section-title">Three Moves to <span class="gold-gradient-text">Category Checkmate</span></h2>
+          <p class="section-subtitle">
+            Random creator shoutouts leave revenue to chance. Gravity 7X deploys a disciplined three-phase grandmaster framework built for predictable cultural and commercial dominance.
+          </p>
+        </div>
+
+        <div class="strategy-grid">
+          <!-- Phase 1: The Opening / Prarambh -->
+          <article class="strategy-card gravity-drop delay-1">
+            <div>
+              <div class="strategy-art-banner">
+                <img
+                  src="https://images.unsplash.com/photo-1586165368502-1bad197a6461?auto=format&fit=crop&w=900&q=85"
+                  alt="Dark Realistic Black Chess Knight Opening Move on Dark Board"
+                  class="strategy-photo-img"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="this.onerror=null;this.src='https://placehold.co/900x400/07152E/D4AF37?text=PHASE+01+%E2%80%A2+THE+OPENING';"
+                />
+                <div class="strategy-photo-overlay" aria-hidden="true"></div>
+                <span class="strategy-phase-badge">Phase 01 &bull; The Opening</span>
+              </div>
+              <div class="strategy-card-body">
+                <div>
+                  <div class="strategy-hindi-sub">प्रारंभ (Prarambh) &bull; सटीक लक्ष्य और शोध</div>
+                  <h3>Audience &amp; Cultural Intelligence</h3>
+                  <p>
+                    Control the center of the board from move one. We audit audience authenticity, city-tier purchasing power, and cultural white spaces before allocating a single rupee.
+                  </p>
+                </div>
+                <ul class="strategy-checklist">
+                  <li><span class="gold-bullet">&#10003;</span> AI Fake-Follower &amp; Engagement Pod Audit</li>
+                  <li><span class="gold-bullet">&#10003;</span> Tier-1, 2 &amp; 3 Buyer Cohort Mapping</li>
+                  <li><span class="gold-bullet">&#10003;</span> Competitive Share-of-Voice Diagnostics</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Phase 2: The Middlegame / Rananeeti -->
+          <article class="strategy-card featured-phase gravity-drop delay-2">
+            <div>
+              <div class="strategy-art-banner">
+                <img
+                  src="https://images.unsplash.com/photo-1560174038-da43ac74f01b?auto=format&fit=crop&w=900&q=85"
+                  alt="Dark Realistic Black Chess Pieces Strategic Formation in Middlegame"
+                  class="strategy-photo-img"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="this.onerror=null;this.src='https://placehold.co/900x400/07152E/D4AF37?text=PHASE+02+%E2%80%A2+THE+MIDDLEGAME';"
+                />
+                <div class="strategy-photo-overlay" aria-hidden="true"></div>
+                <span class="strategy-phase-badge">Phase 02 &bull; The Middlegame</span>
+              </div>
+              <div class="strategy-card-body">
+                <div>
+                  <div class="strategy-hindi-sub">रणनीति (Rananeeti) &bull; असली कहानियाँ और वायरल लहर</div>
+                  <h3>Creator Casting &amp; Viral Storytelling</h3>
+                  <p>
+                    Coordinate multi-creator waves across 14+ languages using 3-second retention hooks and native narrative arcs that turn passive scrollers into vocal brand advocates.
+                  </p>
+                </div>
+                <ul class="strategy-checklist">
+                  <li><span class="gold-bullet">&#10003;</span> Hook-Rate &amp; Watch-Time Script Labs</li>
+                  <li><span class="gold-bullet">&#10003;</span> Synchronized Multi-Platform Drops</li>
+                  <li><span class="gold-bullet">&#10003;</span> Authentic Vernacular Storytelling</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Phase 3: The Endgame / Vijay -->
+          <article class="strategy-card gravity-drop delay-3">
+            <div>
+              <div class="strategy-art-banner">
+                <img
+                  src="https://images.unsplash.com/photo-1528819622765-d6bcf132f793?auto=format&fit=crop&w=900&q=85"
+                  alt="Dark Realistic Black King Checkmate Victory on Dark Chessboard"
+                  class="strategy-photo-img"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="this.onerror=null;this.src='https://placehold.co/900x400/07152E/D4AF37?text=PHASE+03+%E2%80%A2+THE+ENDGAME';"
+                />
+                <div class="strategy-photo-overlay" aria-hidden="true"></div>
+                <span class="strategy-phase-badge">Phase 03 &bull; The Endgame</span>
+              </div>
+              <div class="strategy-card-body">
+                <div>
+                  <div class="strategy-hindi-sub">विजय (Vijay) &bull; निर्णायक जीत और 7X ग्रोथ</div>
+                  <h3>Performance Attribution &amp; 7X Scale</h3>
+                  <p>
+                    Impressions without revenue are a stalemate. We track every click via custom UTMs and amplify top-performing creator reels through Meta &amp; Google Spark Ads.
+                  </p>
+                </div>
+                <ul class="strategy-checklist">
+                  <li><span class="gold-bullet">&#10003;</span> Custom UTM &amp; Coupon Order Attribution</li>
+                  <li><span class="gold-bullet">&#10003;</span> Creator Whitelisting &amp; Spark Ads Scale</li>
+                  <li><span class="gold-bullet">&#10003;</span> Real-Time Executive ROI Telemetry</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. SECTION B — 360° INFLUENCER MARKETING ECOSYSTEM (INTERACTIVE TABS)
+    ======================================================================= -->
+    <section id="architecture" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow-pill">360° Influencer Marketing Ecosystem</span>
+          <h2 class="section-title">Full-Spectrum <span class="gold-gradient-text">Creator Infrastructure</span></h2>
+          <p class="section-subtitle">
+            Explore our end-to-end execution engine spanning 8 campaign formats, 6 social platforms, 4 creator tiers, and enterprise-grade AI vetting &amp; ASCI compliance.
+          </p>
+        </div>
+
+        <div class="arch-tabs-nav" role="tablist" aria-label="360 Influencer Marketing Ecosystem">
+          <button type="button" class="arch-tab-btn active" data-arch="formats">Campaign Formats (8)</button>
+          <button type="button" class="arch-tab-btn" data-arch="platforms">Social Platforms (6)</button>
+          <button type="button" class="arch-tab-btn" data-arch="tiers">Creator Tiers (4)</button>
+          <button type="button" class="arch-tab-btn" data-arch="governance">AI Vetting &amp; ASCI Compliance (4)</button>
+        </div>
+
+        <!-- Tab 1: Campaign Formats -->
+        <div id="arch-formats" class="arch-panel active">
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">01 &bull; Brand Authority</span>
+              <h3>Creator Collaborations</h3>
+              <p>Bespoke Instagram Reels, YouTube deep-dives, and Story funnels crafted with category-defining creators.</p>
+            </div>
+            <div class="arch-outcome">High Category Recall &amp; Trust</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">02 &bull; Paid Media Velocity</span>
+              <h3>UGC Ad Creatives</h3>
+              <p>Studio-grade User-Generated Content engineered with 3-second visual hooks built to outperform traditional studio ads.</p>
+            </div>
+            <div class="arch-outcome">Up to 44% Lower Acquisition CPA</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">03 &bull; Direct ROAS</span>
+              <h3>Performance &amp; Affiliate</h3>
+              <p>Trackable UTM links, custom creator coupon codes, and CPA/CPS revenue-share models tied directly to checkouts.</p>
+            </div>
+            <div class="arch-outcome">100% Verifiable Order Attribution</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">04 &bull; Cultural Waves</span>
+              <h3>Meme &amp; Cultural Seeding</h3>
+              <p>Rapid-response topical meme networks and grassroots PR box seeding waves that spark nationwide conversations.</p>
+            </div>
+            <div class="arch-outcome">Explosive Organic Share Velocity</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">05 &bull; Long-Term Equity</span>
+              <h3>Brand Ambassadors</h3>
+              <p>Multi-quarter creator retainers, co-created capsule collections, and category-exclusive brand faces.</p>
+            </div>
+            <div class="arch-outcome">Compounding Audience Affinity</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">06 &bull; Real-Time Conversion</span>
+              <h3>Live Commerce</h3>
+              <p>Interactive live shopping streams and limited-drop countdown broadcasts driving immediate checkout surges.</p>
+            </div>
+            <div class="arch-outcome">Instant Cart Conversion Spikes</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">07 &bull; Algorithmic Scale</span>
+              <h3>Spark Ads / Whitelisting</h3>
+              <p>Amplifying winning organic creator posts directly through creator handles via Meta &amp; YouTube paid media.</p>
+            </div>
+            <div class="arch-outcome">Predictable 7X Scaling Engine</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">08 &bull; Flagship Immersion</span>
+              <h3>Experiential Events</h3>
+              <p>Curated creator retreats, flagship store launches, and VIP red-carpet experiences designed for multi-angle content.</p>
+            </div>
+            <div class="arch-outcome">High-Prestige PR &amp; Social Buzz</div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Platforms -->
+        <div id="arch-platforms" class="arch-panel">
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">Visual Discovery</span>
+              <h3>Instagram Reels &amp; Stories</h3>
+              <p>Collab Reels, interactive link-sticker Story funnels, Broadcast Channel drops, and aesthetic carousels.</p>
+            </div>
+            <div class="arch-outcome">Fastest Viral Discovery Engine</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">High-Intent Search</span>
+              <h3>YouTube Long-Form &amp; Shorts</h3>
+              <p>In-depth product reviews, 60-second mid-roll integrations, tech unboxings, and high-frequency YouTube Shorts.</p>
+            </div>
+            <div class="arch-outcome">Evergreen SEO &amp; High-Ticket Trust</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">B2B &amp; Executive</span>
+              <h3>LinkedIn B2B Thought Leadership</h3>
+              <p>Startup founders, SaaS operators, and finance analysts driving enterprise demos, hiring authority, and investor trust.</p>
+            </div>
+            <div class="arch-outcome">High-Value Decision-Maker Pipeline</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">Real-Time Pulse</span>
+              <h3>X / Twitter Cultural Waves</h3>
+              <p>Coordinated hashtag takeovers, analytical threads, and live Audio Spaces during product launches and sports events.</p>
+            </div>
+            <div class="arch-outcome">Instant Cultural Narrative Control</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">Gen-Z Spotlight</span>
+              <h3>Snapchat</h3>
+              <p>Raw daily-life Snap Stars, custom AR lenses, and Spotlight bursts capturing 18–24 youth across metros and Tier-2 cities.</p>
+            </div>
+            <div class="arch-outcome">High Daily Gen-Z Frequency</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">Deep Audio &amp; Bharat</span>
+              <h3>Regional &amp; Audio Podcasts</h3>
+              <p>Host-read podcast sponsorships and Bharat vernacular platforms (Moj, Josh, ShareChat) for deep household trust.</p>
+            </div>
+            <div class="arch-outcome">Unmatched Regional Affinity</div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Creator Tiers -->
+        <div id="arch-tiers" class="arch-panel">
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">&#9823; 1K – 10K Followers</span>
+              <h3>Nano Creators</h3>
+              <p>Hyper-local peer-to-peer voices delivering up to 8.5% authentic engagement—ideal for product seeding, reviews, and city launches.</p>
+            </div>
+            <div class="arch-outcome">Hyper-Local Trust &amp; Volume</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">&#9822; 10K – 100K Followers</span>
+              <h3>Micro Creators</h3>
+              <p>Niche category authorities (Skincare, Finance, Fitness, Tech) delivering the highest direct-response conversion rate per rupee.</p>
+            </div>
+            <div class="arch-outcome">Peak Engagement &amp; Niche Authority</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">&#9813; 100K – 1M Followers</span>
+              <h3>Macro Creators</h3>
+              <p>Established digital stars with cinema-grade production and multi-million organic reach to propel category leadership.</p>
+            </div>
+            <div class="arch-outcome">Mass Category Reach + Brand Lift</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">&#9812; 1M+ Followers</span>
+              <h3>Mega &amp; Celebrity</h3>
+              <p>Household entertainers, athletes, and marquee YouTubers for nationwide launches, festive tentpoles, and instant authority.</p>
+            </div>
+            <div class="arch-outcome">Cultural Moments &amp; Marquee Launches</div>
+          </div>
+        </div>
+
+        <!-- Tab 4: Governance & Tech -->
+        <div id="arch-governance" class="arch-panel">
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">Forensic Vetting</span>
+              <h3>AI Audience Authenticity Vetting</h3>
+              <p>Deep audits of follower growth trajectories, engagement pod detection, real audience age/gender split, and city-tier density.</p>
+            </div>
+            <div class="arch-outcome">Zero Bot or Inflated Reach Waste</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">Brand Safety</span>
+              <h3>ASCI Compliance</h3>
+              <p>100% adherence to ASCI paid-partnership guidelines, category exclusivity clauses, and paid ad whitelisting usage rights.</p>
+            </div>
+            <div class="arch-outcome">Enterprise-Grade Legal Protection</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">Creative Engineering</span>
+              <h3>Creative Hook Labs</h3>
+              <p>Data-backed storyboarding, trend audio pairing, and A/B tested 3-second opening hooks engineered for maximum retention.</p>
+            </div>
+            <div class="arch-outcome">Superior 3-Second Hold Rates</div>
+          </div>
+          <div class="arch-card">
+            <div>
+              <span class="arch-kicker">Live Telemetry</span>
+              <h3>Real-Time ROI Dashboards</h3>
+              <p>Live tracking of views, saves, link clicks, coupon redemptions, and single-window GST invoicing across all creators.</p>
+            </div>
+            <div class="arch-outcome">Complete Financial Transparency</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. SECTION C — PAN-INDIA & GLOBAL 14+ LANGUAGES MATRIX
+    ======================================================================= -->
+    <section id="languages" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow-pill">Pan-India &amp; Global Creator Universe</span>
+          <h2 class="section-title">14+ Languages. <span class="gold-gradient-text">One Unified Orbit.</span></h2>
+          <p class="section-subtitle">
+            India’s next 400 million digital buyers shop in their mother tongue. Select any language node below to inspect live creator pool metrics and regional market intelligence.
+          </p>
+        </div>
+
+        <div id="lang-universe-grid" class="lang-universe-grid"></div>
+
+        <div id="lang-intel-banner" class="lang-intel-banner" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. SECTION D — INTERACTIVE 8-BRAND PLAYBOOK SLIDE DECK
+    ======================================================================= -->
+    <section id="playbooks" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow-pill">Strategic Case Playbooks</span>
+          <h2 class="section-title">How Category Leaders <span class="gold-gradient-text">Command The Board</span></h2>
+          <p class="section-subtitle">
+            Explore curated strategic campaign blueprints modeled for India’s fastest-growing consumer brands: boAt, Mamaearth, Zepto, Nykaa, CRED, Lenskart, Myntra, and SUGAR Cosmetics.
+          </p>
+        </div>
+
+        <div class="deck-controls-bar">
+          <div id="brand-pills-row" class="brand-pills-row" role="tablist" aria-label="Select Brand Campaign Playbook"></div>
+          <div class="deck-nav-btns">
+            <button id="deck-prev-btn" type="button" class="deck-nav-btn" aria-label="Previous Playbook">&larr; Prev</button>
+            <button id="deck-next-btn" type="button" class="deck-nav-btn" aria-label="Next Playbook">Next &rarr;</button>
+          </div>
+        </div>
+
+        <div id="playbook-slide-card" class="playbook-slide-card" aria-live="polite"></div>
+
+        <div class="deck-status-strip">
+          <span id="deck-counter-text">Playbook 01 of 08</span>
+          <span>Use &larr; / &rarr; arrow keys or select any brand above &bull; Gravity 7X Strategy Archive</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. SECTION E — LIVE 7X CAMPAIGN ROI CALCULATOR
+    ======================================================================= -->
+    <section id="estimator" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow-pill">Interactive 7X Campaign ROI Calculator</span>
+          <h2 class="section-title">Forecast Your <span class="gold-gradient-text">7X Campaign Impact</span></h2>
+          <p class="section-subtitle">
+            Calibrate your campaign investment from &#8377;50,000 to &#8377;50,00,000 and select your creator tier formation to model reach, engagement, and target 7X ROAS.
+          </p>
+        </div>
+
+        <div class="estimator-panel">
+          <div>
+            <div class="budget-header-row">
+              <label for="budget-range" style="font-size:0.78rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-silver);">Campaign Investment</label>
+              <span id="budget-value-display" class="budget-amount-display">&#8377;5,00,000</span>
+            </div>
+            <input id="budget-range" type="range" min="50000" max="5000000" step="50000" value="500000" />
+            <div style="display:flex;justify-content:space-between;font-size:0.75rem;font-weight:600;color:var(--text-muted);margin-top:0.5rem;">
+              <span>&#8377;50,000</span>
+              <span>&#8377;25,00,000</span>
+              <span>&#8377;50,00,000</span>
+            </div>
+
+            <div style="margin-top:1.95rem;">
+              <div style="font-size:0.78rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-silver);">Creator Tier Formation</div>
+              <div id="tier-selector-grid" class="tier-selector-grid">
+                <button type="button" class="tier-choice-btn" data-tier="nanoMicro">
+                  <div class="tier-choice-tag">Swarm</div>
+                  <div class="tier-choice-name">Nano / Micro</div>
+                </button>
+                <button type="button" class="tier-choice-btn active" data-tier="balanced">
+                  <div class="tier-choice-tag">Grandmaster</div>
+                  <div class="tier-choice-name">Balanced Hybrid</div>
+                </button>
+                <button type="button" class="tier-choice-btn" data-tier="macroMega">
+                  <div class="tier-choice-tag">Royal</div>
+                  <div class="tier-choice-name">Macro / Mega</div>
+                </button>
+              </div>
+            </div>
+
+            <div style="margin-top:2rem;">
+              <a id="send-brief-wa-btn"
+                 href="https://wa.me/918521422294"
+                 target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" style="width:100%;">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.88 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+                <span>Send Brief via WhatsApp (+91 85214 22294)</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="estimator-metrics-grid">
+            <div class="est-metric-tile">
+              <div class="est-tile-label">Estimated Creator Roster</div>
+              <div id="est-roster" class="est-tile-value">22 Creators</div>
+              <div id="est-roster-note" style="font-size:0.78rem;color:var(--text-silver);margin-top:0.25rem;">Balanced Micro + Macro mix</div>
+            </div>
+            <div class="est-metric-tile">
+              <div class="est-tile-label">Organic + Amplified Reach</div>
+              <div id="est-reach" class="est-tile-value">2.80M+</div>
+              <div style="font-size:0.78rem;color:var(--text-silver);margin-top:0.25rem;">Verified cross-platform views</div>
+            </div>
+            <div class="est-metric-tile">
+              <div class="est-tile-label">Engagement Volume</div>
+              <div id="est-engagement" class="est-tile-value">145K+</div>
+              <div id="est-er-note" style="font-size:0.78rem;color:var(--text-silver);margin-top:0.25rem;">~5.2% saves, shares &amp; clicks</div>
+            </div>
+            <div class="est-metric-tile">
+              <div class="est-tile-label">Target Multiplier</div>
+              <div id="est-multiplier" class="est-tile-value">7.0X ROAS</div>
+              <div style="font-size:0.78rem;color:var(--text-silver);margin-top:0.25rem;">UTM + Spark Ads attributed</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         8. SECTION F — DIRECT CONTACT HUB & CAMPAIGN BRIEF DISPATCH
+    ======================================================================= -->
+    <section id="contact" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow-pill">Direct Command &amp; Contact Hub</span>
+          <h2 class="section-title">Initiate Your <span class="gold-gradient-text">Winning Move</span></h2>
+          <p class="section-subtitle">
+            Configure your campaign brief below for instant dispatch via WhatsApp or Gmail, or connect directly across our official social and executive channels.
+          </p>
+        </div>
+
+        <div class="command-grid">
+          <div class="brief-form-card">
+            <h3 class="serif-display" style="font-size:1.45rem;font-weight:700;color:var(--text-white);">Interactive Campaign Brief Builder</h3>
+            <p style="font-size:0.9rem;color:var(--text-silver);margin-top:0.3rem;">
+              Enter your brand objectives and route your structured brief straight to WhatsApp or Gmail.
+            </p>
+
+            <form id="campaign-brief-form" class="form-stack" novalidate>
+              <div class="form-two-col">
+                <div>
+                  <label for="brief-brand" class="field-label">Brand Name *</label>
+                  <input id="brief-brand" type="text" class="field-input" placeholder="e.g., Aurelia Luxury" required />
+                </div>
+                <div>
+                  <label for="brief-goal" class="field-label">Primary Campaign Goal</label>
+                  <select id="brief-goal" class="field-input">
+                    <option value="7X Direct Sales & ROAS">7X Direct Sales &amp; ROAS</option>
+                    <option value="Product Launch & Cultural Buzz">Product Launch &amp; Cultural Buzz</option>
+                    <option value="High-Converting UGC Ad Creatives">High-Converting UGC Ad Creatives</option>
+                    <option value="Pan-India 14+ Language Expansion">Pan-India 14+ Language Expansion</option>
+                    <option value="B2B LinkedIn Executive Authority">B2B LinkedIn Executive Authority</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-two-col">
+                <div>
+                  <label for="brief-language" class="field-label">Target Language Universe</label>
+                  <select id="brief-language" class="field-input">
+                    <option value="Hinglish + Hindi (Pan-India)">Hinglish + Hindi (Pan-India)</option>
+                    <option value="English + Hinglish (Metro Tier-1)">English + Hinglish (Metro Tier-1)</option>
+                    <option value="South India Cluster (Tamil, Telugu, Kannada, Malayalam)">South India (TA, TE, KN, ML)</option>
+                    <option value="West & East Cluster (Marathi, Gujarati, Bengali, Odia)">West &amp; East (MR, GU, BN, OR)</option>
+                    <option value="North & Heartlands (Punjabi, Bhojpuri, Assamese)">North &amp; Heartlands (PA, BHO, AS)</option>
+                    <option value="All 14+ Languages Nationwide">All 14+ Languages Nationwide</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="brief-budget" class="field-label">Estimated Campaign Budget</label>
+                  <select id="brief-budget" class="field-input">
+                    <option value="₹50,000 – ₹2,00,000">&#8377;50,000 – &#8377;2,00,000</option>
+                    <option value="₹2,00,000 – ₹7,50,000" selected>&#8377;2,00,000 – &#8377;7,50,000</option>
+                    <option value="₹7,50,000 – ₹20,00,000">&#8377;7,50,000 – &#8377;20,00,000</option>
+                    <option value="₹20,00,000 – ₹50,00,000+">&#8377;20,00,000 – &#8377;50,00,000+</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="brief-notes" class="field-label">Campaign Notes (Optional)</label>
+                <textarea id="brief-notes" rows="2" class="field-input" placeholder="Share launch timeline, preferred platforms, or deliverables..."></textarea>
+              </div>
+
+              <div style="display:flex;flex-wrap:wrap;gap:0.85rem;margin-top:0.35rem;">
+                <button type="submit" data-route="whatsapp" class="btn btn-whatsapp route-submit-btn" style="flex:1;min-width:210px;">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.88 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+                  <span>Send Brief via WhatsApp</span>
+                </button>
+                <button type="submit" data-route="email" class="btn btn-gold route-submit-btn" style="flex:1;min-width:210px;">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4.2-8 5-8-5V6l8 5 8-5v2.2Z"/></svg>
+                  <span>Send Brief via Gmail</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Official Direct Channels & Social Links Grid -->
+          <div class="channels-hub-card" aria-label="Official Direct Channels and Social Links">
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem;">
+              <div>
+                <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold-champagne);">Direct Executive Desk &amp; Social Presence</div>
+                <h3 class="serif-display" style="font-size:1.3rem;font-weight:700;color:var(--text-white);margin-top:0.25rem;">Official Direct Channels &amp; Social Links</h3>
+              </div>
+              <span style="font-size:0.8rem;font-weight:600;color:var(--text-silver);">Response SLA: Under 2 Hours</span>
+            </div>
+
+            <div class="channels-hub-grid">
+              <a href="https://wa.me/918521422294?text=Hi%20Gravity%207X%2C%20I%20would%20like%20to%20launch%20an%20influencer%20marketing%20campaign."
+                 target="_blank" rel="noopener noreferrer" class="channel-link-tile">
+                <span class="channel-icon-badge" style="color:#34D399;">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.88 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+                </span>
+                <span class="channel-tile-title">WhatsApp Direct</span>
+                <span class="channel-tile-handle">+91 85214 22294</span>
+              </a>
+
+              <a href="mailto:gravity7x.in@gmail.com?subject=Campaign%20Inquiry%20%E2%80%94%20Gravity%207X"
+                 class="channel-link-tile">
+                <span class="channel-icon-badge" style="color:#F87171;">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4.2-8 5-8-5V6l8 5 8-5v2.2Z"/></svg>
+                </span>
+                <span class="channel-tile-title">Official Gmail</span>
+                <span class="channel-tile-handle">gravity7x.in@gmail.com</span>
+              </a>
+
+              <a href="https://instagram.com/gravity7x.in"
+                 target="_blank" rel="noopener noreferrer" class="channel-link-tile">
+                <span class="channel-icon-badge" style="color:#F472B6;">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6Zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>
+                </span>
+                <span class="channel-tile-title">Instagram</span>
+                <span class="channel-tile-handle">@gravity7x.in</span>
+              </a>
+
+              <a href="https://www.linkedin.com/company/gravity-7x/"
+                 target="_blank" rel="noopener noreferrer" class="channel-link-tile">
+                <span class="channel-icon-badge" style="color:#60A5FA;">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+                </span>
+                <span class="channel-tile-title">LinkedIn</span>
+                <span class="channel-tile-handle">Gravity 7X</span>
+              </a>
+
+              <a href="https://www.facebook.com/profile.php?id=61597153191148"
+                 target="_blank" rel="noopener noreferrer" class="channel-link-tile">
+                <span class="channel-icon-badge" style="color:#38BDF8;">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95Z"/></svg>
+                </span>
+                <span class="channel-tile-title">Facebook</span>
+                <span class="channel-tile-handle">Gravity 7X Official</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       LUXURY FOOTER
+  ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main-row">
+        <div>
+          <img class="brand-logo-png gravity7x-logo-img" alt="Gravity 7X — Connect • Influence • Grow" width="225" height="52" style="margin-bottom:0.9rem;" />
+          <p style="font-size:0.86rem;color:var(--text-silver);max-width:440px;">
+            Every Move Creates Influence &mdash; हर चाल से बनता है प्रभाव. Where Brands Meet Their Universe. India’s premier strategic influencer marketing agency.
+          </p>
+        </div>
+
+        <div class="footer-social-row" aria-label="Official Gravity 7X Social Media Channels">
+          <a href="https://wa.me/918521422294?text=Hi%20Gravity%207X%2C%20I%20would%20like%20to%20launch%20an%20influencer%20marketing%20campaign."
+             target="_blank" rel="noopener noreferrer" class="footer-social-link" style="color:#34D399;" aria-label="WhatsApp" title="WhatsApp (+91 85214 22294)">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.88 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+          </a>
+          <a href="mailto:gravity7x.in@gmail.com?subject=Campaign%20Inquiry%20%E2%80%94%20Gravity%207X"
+             class="footer-social-link" style="color:#F87171;" aria-label="Gmail" title="Gmail (gravity7x.in@gmail.com)">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4.2-8 5-8-5V6l8 5 8-5v2.2Z"/></svg>
+          </a>
+          <a href="https://instagram.com/gravity7x.in"
+             target="_blank" rel="noopener noreferrer" class="footer-social-link" style="color:#F472B6;" aria-label="Instagram" title="Instagram (@gravity7x.in)">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6Zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/company/gravity-7x/"
+             target="_blank" rel="noopener noreferrer" class="footer-social-link" style="color:#60A5FA;" aria-label="LinkedIn" title="LinkedIn (Gravity 7X)">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61597153191148"
+             target="_blank" rel="noopener noreferrer" class="footer-social-link" style="color:#38BDF8;" aria-label="Facebook" title="Facebook (Gravity 7X)">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-copyright">
+        <span>&copy; 2026 GRAVITY 7X. All Rights Reserved.</span>
+        <span>Every Move Creates Influence &bull; Connect &bull; Influence &bull; Grow</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       100% SELF-CONTAINED JAVASCRIPT ENGINE
+  ========================================================================= -->
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      'use strict';
+
+      var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var hasFinePointer = window.matchMedia && window.matchMedia('(pointer: fine)').matches;
+
+      // -----------------------------------------------------------------------
+      // EXACT GRAVITY 7X LOGO PNG GENERATOR
+      // -----------------------------------------------------------------------
+      function renderGravity7xLogoPng() {
+        var logoImgs = document.querySelectorAll('.gravity7x-logo-img');
+        if (!logoImgs.length) return;
+
+        var c = document.createElement('canvas');
+        var scale = 2;
+        c.width = 468 * scale;
+        c.height = 108 * scale;
+        var ctx = c.getContext('2d');
+        if (!ctx) return;
+        ctx.scale(scale, scale);
+
+        var goldGrad = ctx.createLinearGradient(0, 0, 468, 108);
+        goldGrad.addColorStop(0, '#F6D365');
+        goldGrad.addColorStop(0.48, '#D4AF37');
+        goldGrad.addColorStop(1, '#9A7218');
+
+        var goldFacetGrad = ctx.createLinearGradient(468, 0, 0, 108);
+        goldFacetGrad.addColorStop(0, '#FFF0B3');
+        goldFacetGrad.addColorStop(0.5, '#D4AF37');
+        goldFacetGrad.addColorStop(1, '#8A6312');
+
+        var navyGrad = ctx.createLinearGradient(0, 0, 100, 100);
+        navyGrad.addColorStop(0, '#2554C7');
+        navyGrad.addColorStop(0.55, '#13327A');
+        navyGrad.addColorStop(1, '#09193D');
+
+        // Left Emblem: Curved G + Upward-Right Arrow + Faceted Gold Triangle
+        ctx.save();
+        ctx.translate(6, 7);
+        ctx.lineJoin = 'round';
+        ctx.lineWidth = 1;
+        ctx.strokeStyle = '#93C5FD';
+        ctx.fillStyle = navyGrad;
+
+        // Outer Curved G Shell
+        ctx.beginPath();
+        ctx.moveTo(78, 8);
+        ctx.lineTo(44, 8);
+        ctx.bezierCurveTo(20.5, 8, 4, 24, 4, 47);
+        ctx.bezierCurveTo(4, 62, 11, 74.5, 22, 81.5);
+        ctx.lineTo(34.5, 69);
+        ctx.bezierCurveTo(26.5, 64, 22, 56.5, 22, 47);
+        ctx.bezierCurveTo(22, 33, 31.5, 24.5, 45, 24.5);
+        ctx.lineTo(63.5, 24.5);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+
+        // Integrated Arrow Head & Stem
+        ctx.beginPath();
+        ctx.moveTo(41, 39.5);
+        ctx.lineTo(83.5, 39.5);
+        ctx.lineTo(83.5, 75.5);
+        ctx.lineTo(66.5, 89);
+        ctx.lineTo(66.5, 55);
+        ctx.lineTo(30.5, 55);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+
+        // Diagonal Arrow Shaft
+        ctx.beginPath();
+        ctx.moveTo(9.5, 90);
+        ctx.lineTo(44.5, 59.5);
+        ctx.lineTo(59, 59.5);
+        ctx.lineTo(23.5, 90);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+
+        // Gold Triangle Nestled Under Diagonal Shaft
+        ctx.fillStyle = goldGrad;
+        ctx.strokeStyle = '#F6D365';
+        ctx.lineWidth = 0.6;
+        ctx.beginPath();
+        ctx.moveTo(30.5, 90);
+        ctx.lineTo(62.5, 61.5);
+        ctx.lineTo(62.5, 90);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+        ctx.restore();
+
+        // Crisp Vertical Divider Line
+        ctx.fillStyle = '#E2E8F0';
+        ctx.beginPath();
+        ctx.roundRect(106, 8, 2.4, 90, 1.2);
+        ctx.fill();
+
+        // Wordmark: "Gravity 7X" + "CONNECT • INFLUENCE • GROW"
+        ctx.save();
+        ctx.translate(122, 11);
+        ctx.font = '800 54px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif';
+        ctx.fillStyle = '#F8FAFC';
+        ctx.textBaseline = 'alphabetic';
+
+        // Render "Gravity" without upper dot on "i"
+        ctx.fillText('Grav\u0131ty', 0, 55);
+
+        // Right-Angled Gold Triangle Accent on top of "i"
+        ctx.fillStyle = goldGrad;
+        ctx.beginPath();
+        ctx.moveTo(136, 14);
+        ctx.lineTo(147, 3.5);
+        ctx.lineTo(147, 14);
+        ctx.closePath();
+        ctx.fill();
+
+        // Bold Geometric "7"
+        ctx.fillStyle = '#F8FAFC';
+        ctx.beginPath();
+        ctx.moveTo(192, 14);
+        ctx.lineTo(232, 14);
+        ctx.lineTo(211, 55);
+        ctx.lineTo(195, 55);
+        ctx.lineTo(213, 24);
+        ctx.lineTo(192, 24);
+        ctx.closePath();
+        ctx.fill();
+
+        // Faceted 3D Metallic Gold "X"
+        ctx.save();
+        ctx.translate(231, 13);
+        ctx.fillStyle = goldGrad;
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        ctx.lineTo(16, 0);
+        ctx.lineTo(44, 42);
+        ctx.lineTo(28, 42);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.fillStyle = goldFacetGrad;
+        ctx.beginPath();
+        ctx.moveTo(28, 0);
+        ctx.lineTo(44, 0);
+        ctx.lineTo(16, 42);
+        ctx.lineTo(0, 42);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.fillStyle = 'rgba(184, 142, 30, 0.55)';
+        ctx.beginPath();
+        ctx.moveTo(15, 21);
+        ctx.lineTo(22, 11);
+        ctx.lineTo(29, 21);
+        ctx.lineTo(22, 31);
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+
+        // Exact Tagline: CONNECT • INFLUENCE • GROW
+        ctx.font = '700 11.2px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+        ctx.fillStyle = '#CBD5E1';
+        ctx.fillText('C O N N E C T', 2, 83);
+
+        ctx.fillStyle = '#D4AF37';
+        ctx.beginPath();
+        ctx.arc(92, 79, 2.7, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = '#CBD5E1';
+        ctx.fillText('I N F L U E N C E', 104, 83);
+
+        ctx.fillStyle = '#D4AF37';
+        ctx.beginPath();
+        ctx.arc(212, 79, 2.7, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = '#CBD5E1';
+        ctx.fillText('G R O W', 224, 83);
+        ctx.restore();
+
+        var pngDataUrl = c.toDataURL('image/png');
+        for (var idx = 0; idx < logoImgs.length; idx++) {
+          logoImgs[idx].src = pngDataUrl;
+        }
+      }
+
+      renderGravity7xLogoPng();
+
+      // -----------------------------------------------------------------------
+      // REVEAL ANIMATION TRIGGERS
+      // -----------------------------------------------------------------------
+      var dropElements = document.querySelectorAll('.gravity-drop');
+      for (var dInit = 0; dInit < dropElements.length; dInit++) {
+        dropElements[dInit].classList.add('is-visible');
+      }
+
+      // -----------------------------------------------------------------------
+      // 1. TOAST NOTIFICATION UTILITY
+      // -----------------------------------------------------------------------
+      var toastEl = document.getElementById('luxury-toast');
+      var toastTimer = null;
+
+      function showToast(message) {
+        if (!toastEl) return;
+        toastEl.textContent = message;
+        toastEl.classList.add('show');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove('show');
+        }, 3200);
+      }
+
+      // -----------------------------------------------------------------------
+      // 2. HTML5 2D CANVAS UNIVERSE HERO (OFFSCREEN CACHED BACKDROP + PAUSE ON OFF-SCREEN)
+      // -----------------------------------------------------------------------
+      var spaceIntroSection = document.getElementById('space-intro');
+      var spaceCanvas = document.getElementById('space-canvas');
+
+      function startSpaceCanvas() {
+        if (!spaceCanvas || !spaceCanvas.getContext) return;
+        var ctx = spaceCanvas.getContext('2d', { alpha: false });
+        if (!ctx) ctx = spaceCanvas.getContext('2d');
+
+        var bgCacheCanvas = document.createElement('canvas');
+        var bgCacheCtx = bgCacheCanvas.getContext('2d', { alpha: false }) || bgCacheCanvas.getContext('2d');
+
+        var width = 0;
+        var height = 0;
+        var dpr = 1;
+        var isCanvasInView = true;
+        var rafId = null;
+        var lastFrameTime = 0;
+        var resizeTimer = null;
+
+        var isMobileViewport = (window.innerWidth || 1280) < 768;
+        var starCount = isMobileViewport ? 140 : 280;
+        var stars = [];
+        for (var s = 0; s < starCount; s++) {
+          stars.push({
+            x: Math.random(),
+            y: Math.random(),
+            r: 0.45 + Math.random() * 1.65,
+            alpha: 0.28 + Math.random() * 0.72,
+            speed: 0.002 + Math.random() * 0.005,
+            phase: Math.random() * Math.PI * 2,
+            tint: s % 7 === 0 ? '243, 229, 171' : (s % 5 === 0 ? '147, 197, 253' : '248, 250, 252'),
+            twinkle: s % 3 === 0
+          });
+        }
+
+        var comets = [
+          { x: 0.85, y: 0.12, vx: -0.0038, vy: 0.0021, len: 95, alpha: 0.85 },
+          { x: 0.42, y: 0.05, vx: -0.0032, vy: 0.0018, len: 75, alpha: 0.65 }
+        ];
+
+        var solarPlanets = [
+          { name: 'Mercury', rxFactor: 0.14, ryFactor: 0.055, r: 4.2, speed: 0.0155, angle: 0.4, c1: '#E2E8F0', c2: '#64748B', ring: false },
+          { name: 'Venus',   rxFactor: 0.21, ryFactor: 0.082, r: 6.5, speed: 0.0118, angle: 2.1, c1: '#FDE68A', c2: '#B45309', ring: false },
+          { name: 'Earth',   rxFactor: 0.30, ryFactor: 0.118, r: 10.5, speed: 0.0092, angle: 0.95, c1: '#38BDF8', c2: '#1E3A8A', ring: false, isEarth: true },
+          { name: 'Mars',    rxFactor: 0.39, ryFactor: 0.152, r: 6.2, speed: 0.0074, angle: 4.2, c1: '#FB7185', c2: '#991B1B', ring: false },
+          { name: 'Jupiter', rxFactor: 0.52, ryFactor: 0.205, r: 16.5, speed: 0.0048, angle: 5.4, c1: '#F3E5AB', c2: '#92400E', ring: false, banded: true },
+          { name: 'Saturn',  rxFactor: 0.66, ryFactor: 0.258, r: 13.8, speed: 0.0035, angle: 1.55, c1: '#FDE047', c2: '#854D0E', ring: true },
+          { name: 'Uranus',  rxFactor: 0.79, ryFactor: 0.308, r: 9.2, speed: 0.0024, angle: 3.6, c1: '#67E8F9', c2: '#0E7490', ring: false },
+          { name: 'Neptune', rxFactor: 0.91, ryFactor: 0.355, r: 8.8, speed: 0.0018, angle: 0.15, c1: '#60A5FA', c2: '#1D4ED8', ring: false }
+        ];
+
+        var moonAngle = 0.6;
+        var galaxySpin = 0;
+
+        function rebuildStaticBackdrop() {
+          if (!bgCacheCtx || width <= 0 || height <= 0) return;
+          bgCacheCanvas.width = Math.round(width * dpr);
+          bgCacheCanvas.height = Math.round(height * dpr);
+          bgCacheCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+          var minDim = Math.min(width, height);
+          var sunX = width * 0.5;
+          var sunY = height * 0.62;
+
+          var bgGrad = bgCacheCtx.createRadialGradient(sunX, sunY, 15, sunX, sunY, Math.max(width, height) * 0.85);
+          bgGrad.addColorStop(0, '#102954');
+          bgGrad.addColorStop(0.35, '#07152E');
+          bgGrad.addColorStop(0.72, '#030A18');
+          bgGrad.addColorStop(1, '#010308');
+          bgCacheCtx.fillStyle = bgGrad;
+          bgCacheCtx.fillRect(0, 0, width, height);
+
+          var neb1 = bgCacheCtx.createRadialGradient(width * 0.2, height * 0.28, 10, width * 0.2, height * 0.28, minDim * 0.42);
+          neb1.addColorStop(0, 'rgba(59, 130, 246, 0.16)');
+          neb1.addColorStop(0.5, 'rgba(30, 58, 138, 0.08)');
+          neb1.addColorStop(1, 'rgba(2, 6, 16, 0)');
+          bgCacheCtx.fillStyle = neb1;
+          bgCacheCtx.fillRect(0, 0, width, height);
+
+          var neb2 = bgCacheCtx.createRadialGradient(width * 0.82, height * 0.74, 10, width * 0.82, height * 0.74, minDim * 0.45);
+          neb2.addColorStop(0, 'rgba(212, 175, 55, 0.14)');
+          neb2.addColorStop(0.5, 'rgba(146, 64, 14, 0.06)');
+          neb2.addColorStop(1, 'rgba(2, 6, 16, 0)');
+          bgCacheCtx.fillStyle = neb2;
+          bgCacheCtx.fillRect(0, 0, width, height);
+
+          for (var i = 0; i < stars.length; i++) {
+            var st = stars[i];
+            if (!st.twinkle) {
+              bgCacheCtx.beginPath();
+              bgCacheCtx.arc(st.x * width, st.y * height, st.r, 0, Math.PI * 2);
+              bgCacheCtx.fillStyle = 'rgba(' + st.tint + ', ' + st.alpha.toFixed(2) + ')';
+              bgCacheCtx.fill();
+            }
+          }
+
+          var orbitScaleX = width * 0.48;
+          var orbitScaleY = height * 0.44;
+          for (var o = 0; o < solarPlanets.length; o++) {
+            var orb = solarPlanets[o];
+            bgCacheCtx.beginPath();
+            bgCacheCtx.ellipse(sunX, sunY, orbitScaleX * orb.rxFactor, orbitScaleY * orb.ryFactor, -0.06, 0, Math.PI * 2);
+            bgCacheCtx.strokeStyle = orb.isEarth ? 'rgba(212, 175, 55, 0.28)' : 'rgba(148, 163, 184, 0.14)';
+            bgCacheCtx.lineWidth = orb.isEarth ? 1.2 : 0.85;
+            bgCacheCtx.stroke();
+          }
+
+          var sunR = Math.max(20, minDim * 0.044);
+          var sunCorona = bgCacheCtx.createRadialGradient(sunX, sunY, sunR * 0.3, sunX, sunY, sunR * 4.4);
+          sunCorona.addColorStop(0, 'rgba(255, 252, 232, 1)');
+          sunCorona.addColorStop(0.18, 'rgba(253, 224, 71, 0.85)');
+          sunCorona.addColorStop(0.45, 'rgba(212, 175, 55, 0.24)');
+          sunCorona.addColorStop(1, 'rgba(212, 175, 55, 0)');
+          bgCacheCtx.fillStyle = sunCorona;
+          bgCacheCtx.beginPath();
+          bgCacheCtx.arc(sunX, sunY, sunR * 4.4, 0, Math.PI * 2);
+          bgCacheCtx.fill();
+
+          bgCacheCtx.beginPath();
+          bgCacheCtx.arc(sunX, sunY, sunR, 0, Math.PI * 2);
+          bgCacheCtx.fillStyle = '#FFFBEB';
+          bgCacheCtx.fill();
+        }
+
+        function resizeCanvas() {
+          width = window.innerWidth || 1280;
+          height = window.innerHeight || 720;
+          dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+          spaceCanvas.width = Math.round(width * dpr);
+          spaceCanvas.height = Math.round(height * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          rebuildStaticBackdrop();
+          if (prefersReducedMotion) {
+            renderFrame(performance.now(), 0);
+          }
+        }
+
+        resizeCanvas();
+        window.addEventListener('resize', function () {
+          if (resizeTimer) clearTimeout(resizeTimer);
+          resizeTimer = setTimeout(resizeCanvas, 150);
+        }, { passive: true });
+
+        var renderList = new Array(solarPlanets.length);
+        for (var idx = 0; idx < solarPlanets.length; idx++) {
+          renderList[idx] = { planet: solarPlanets[idx], x: 0, y: 0, depth: 0, scale: 1 };
+        }
+
+        function renderFrame(now, dt) {
+          var minDim = Math.min(width, height);
+          var sunX = width * 0.5;
+          var sunY = height * 0.62;
+
+          ctx.drawImage(bgCacheCanvas, 0, 0, width, height);
+
+          // Distant Rotating Spiral Galaxy in Upper Right
+          galaxySpin += 0.003 * dt;
+          ctx.save();
+          ctx.translate(width * 0.82, height * 0.24);
+          ctx.rotate(-0.42);
+          ctx.scale(1, 0.42);
+          var galCore = ctx.createRadialGradient(0, 0, 2, 0, 0, minDim * 0.13);
+          galCore.addColorStop(0, 'rgba(243, 229, 171, 0.55)');
+          galCore.addColorStop(0.4, 'rgba(96, 165, 250, 0.22)');
+          galCore.addColorStop(1, 'rgba(2, 6, 16, 0)');
+          ctx.fillStyle = galCore;
+          ctx.beginPath();
+          ctx.arc(0, 0, minDim * 0.13, 0, Math.PI * 2);
+          ctx.fill();
+          var galParticleCount = isMobileViewport ? 24 : 40;
+          ctx.fillStyle = 'rgba(243, 229, 171, 0.35)';
+          for (var g = 0; g < galParticleCount; g++) {
+            var ga = g * 0.31 + galaxySpin;
+            var gr = g * (minDim * (isMobileViewport ? 0.0046 : 0.0028));
+            ctx.beginPath();
+            ctx.arc(Math.cos(ga) * gr, Math.sin(ga) * gr, 1.2, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.restore();
+
+          // Twinkling Accent Stars
+          for (var i = 0; i < stars.length; i++) {
+            var st = stars[i];
+            if (st.twinkle) {
+              var twinkle = 0.55 + 0.45 * Math.sin(now * st.speed + st.phase);
+              ctx.beginPath();
+              ctx.arc(st.x * width, st.y * height, st.r, 0, Math.PI * 2);
+              ctx.fillStyle = 'rgba(' + st.tint + ', ' + (st.alpha * twinkle).toFixed(2) + ')';
+              ctx.fill();
+            }
+          }
+
+          // Shooting Comets
+          for (var cm = 0; cm < comets.length; cm++) {
+            var comet = comets[cm];
+            comet.x += comet.vx * dt;
+            comet.y += comet.vy * dt;
+            if (comet.x < -0.15 || comet.y > 1.15) {
+              comet.x = 0.75 + Math.random() * 0.3;
+              comet.y = Math.random() * 0.25;
+            }
+            var cxPos = comet.x * width;
+            var cyPos = comet.y * height;
+            var tailGrad = ctx.createLinearGradient(cxPos, cyPos, cxPos + comet.len, cyPos - comet.len * 0.55);
+            tailGrad.addColorStop(0, 'rgba(243, 229, 171, ' + comet.alpha + ')');
+            tailGrad.addColorStop(1, 'rgba(243, 229, 171, 0)');
+            ctx.strokeStyle = tailGrad;
+            ctx.lineWidth = 1.6;
+            ctx.beginPath();
+            ctx.moveTo(cxPos, cyPos);
+            ctx.lineTo(cxPos + comet.len, cyPos - comet.len * 0.55);
+            ctx.stroke();
+          }
+
+          // Update & Depth-Sort Planets
+          var orbitScaleX = width * 0.48;
+          var orbitScaleY = height * 0.44;
+          var tilt = -0.06;
+          var cosT = Math.cos(tilt);
+          var sinT = Math.sin(tilt);
+
+          for (var p = 0; p < solarPlanets.length; p++) {
+            var pl = solarPlanets[p];
+            pl.angle += pl.speed * dt;
+            var sinA = Math.sin(pl.angle);
+            var lx = Math.cos(pl.angle) * (orbitScaleX * pl.rxFactor);
+            var ly = sinA * (orbitScaleY * pl.ryFactor);
+            var item = renderList[p];
+            item.planet = pl;
+            item.x = sunX + (lx * cosT - ly * sinT);
+            item.y = sunY + (lx * sinT + ly * cosT);
+            item.depth = sinA;
+            item.scale = 0.82 + 0.26 * sinA;
+          }
+
+          renderList.sort(function (a, b) {
+            return a.depth - b.depth;
+          });
+
+          moonAngle += 0.032 * dt;
+
+          for (var k = 0; k < renderList.length; k++) {
+            var entry = renderList[k];
+            var body = entry.planet;
+            var pr = Math.max(3, body.r * entry.scale * (width < 640 ? 0.72 : 1));
+
+            if (body.ring) {
+              ctx.save();
+              ctx.translate(entry.x, entry.y);
+              ctx.rotate(-0.32);
+              ctx.beginPath();
+              ctx.ellipse(0, 0, pr * 2.25, pr * 0.62, 0, 0, Math.PI * 2);
+              ctx.strokeStyle = 'rgba(243, 229, 171, 0.65)';
+              ctx.lineWidth = Math.max(2, pr * 0.28);
+              ctx.stroke();
+              ctx.restore();
+            }
+
+            var pGrad = ctx.createRadialGradient(
+              entry.x - pr * 0.35, entry.y - pr * 0.35, pr * 0.1,
+              entry.x, entry.y, pr * 1.15
+            );
+            pGrad.addColorStop(0, body.c1);
+            pGrad.addColorStop(0.65, body.c2);
+            pGrad.addColorStop(1, '#020617');
+
+            ctx.beginPath();
+            ctx.arc(entry.x, entry.y, pr, 0, Math.PI * 2);
+            ctx.fillStyle = pGrad;
+            ctx.fill();
+
+            if (body.isEarth) {
+              ctx.beginPath();
+              ctx.arc(entry.x, entry.y, pr * 1.38, 0, Math.PI * 2);
+              ctx.fillStyle = 'rgba(56, 189, 248, 0.22)';
+              ctx.fill();
+
+              ctx.beginPath();
+              ctx.ellipse(entry.x - pr * 0.15, entry.y - pr * 0.1, pr * 0.45, pr * 0.3, 0.3, 0, Math.PI * 2);
+              ctx.fillStyle = 'rgba(74, 222, 128, 0.72)';
+              ctx.fill();
+
+              var mx = entry.x + Math.cos(moonAngle) * (pr * 2.15);
+              var my = entry.y + Math.sin(moonAngle) * (pr * 0.95);
+              ctx.beginPath();
+              ctx.arc(mx, my, Math.max(2, pr * 0.3), 0, Math.PI * 2);
+              ctx.fillStyle = '#F8FAFC';
+              ctx.fill();
+            }
+
+            if (body.banded) {
+              ctx.fillStyle = 'rgba(180, 83, 9, 0.35)';
+              ctx.fillRect(entry.x - pr * 0.85, entry.y - pr * 0.32, pr * 1.7, pr * 0.2);
+              ctx.fillRect(entry.x - pr * 0.85, entry.y + pr * 0.16, pr * 1.7, pr * 0.18);
+            }
+          }
+        }
+
+        function tick(now) {
+          if (!isCanvasInView || document.hidden) {
+            rafId = null;
+            return;
+          }
+          var rawDelta = lastFrameTime ? (now - lastFrameTime) / 16.6667 : 1;
+          var dt = rawDelta > 2.5 ? 2.5 : (rawDelta < 0.2 ? 0.2 : rawDelta);
+          lastFrameTime = now;
+          renderFrame(now, dt);
+          rafId = requestAnimationFrame(tick);
+        }
+
+        function startLoop() {
+          if (prefersReducedMotion) {
+            renderFrame(performance.now(), 0);
+            return;
+          }
+          if (!rafId && isCanvasInView && !document.hidden) {
+            lastFrameTime = 0;
+            rafId = requestAnimationFrame(tick);
+          }
+        }
+
+        function stopLoop() {
+          if (rafId) {
+            cancelAnimationFrame(rafId);
+            rafId = null;
+          }
+        }
+
+        if ('IntersectionObserver' in window && spaceIntroSection) {
+          var spaceObserver = new IntersectionObserver(function (entries) {
+            isCanvasInView = entries[0].isIntersecting;
+            if (isCanvasInView) {
+              startLoop();
+            } else {
+              stopLoop();
+            }
+          }, { threshold: 0.02 });
+          spaceObserver.observe(spaceIntroSection);
+        }
+
+        document.addEventListener('visibilitychange', function () {
+          if (document.hidden) {
+            stopLoop();
+          } else {
+            startLoop();
+          }
+        });
+
+        startLoop();
+      }
+
+      startSpaceCanvas();
+
+      // -----------------------------------------------------------------------
+      // 3. HERO CHESS CARD 3D TILT
+      // -----------------------------------------------------------------------
+      var heroChessCard = document.getElementById('hero-chess-card');
+      if (heroChessCard && hasFinePointer && !prefersReducedMotion) {
+        var cachedCardRect = null;
+        var tiltRafPending = false;
+        var lastPointerX = 0;
+        var lastPointerY = 0;
+
+        heroChessCard.addEventListener('mouseenter', function () {
+          cachedCardRect = heroChessCard.getBoundingClientRect();
+          heroChessCard.style.willChange = 'transform';
+        }, { passive: true });
+
+        heroChessCard.addEventListener('mousemove', function (e) {
+          lastPointerX = e.clientX;
+          lastPointerY = e.clientY;
+          if (tiltRafPending) return;
+          tiltRafPending = true;
+          requestAnimationFrame(function () {
+            tiltRafPending = false;
+            var rect = cachedCardRect || heroChessCard.getBoundingClientRect();
+            var nx = (lastPointerX - rect.left) / rect.width - 0.5;
+            var ny = (lastPointerY - rect.top) / rect.height - 0.5;
+            heroChessCard.style.transform = 'perspective(1100px) rotateX(' + (-ny * 7).toFixed(2) + 'deg) rotateY(' + (nx * 9).toFixed(2) + 'deg)';
+          });
+        }, { passive: true });
+
+        heroChessCard.addEventListener('mouseleave', function () {
+          cachedCardRect = null;
+          heroChessCard.style.transform = 'perspective(1100px) rotateX(0deg) rotateY(0deg)';
+          heroChessCard.style.willChange = 'auto';
+        }, { passive: true });
+      }
+
+      // -----------------------------------------------------------------------
+      // 4. MOBILE NAVIGATION DRAWER
+      // -----------------------------------------------------------------------
+      var mobileToggle = document.getElementById('mobile-toggle');
+      var mobileDrawer = document.getElementById('mobile-drawer');
+      if (mobileToggle && mobileDrawer) {
+        mobileToggle.addEventListener('click', function () {
+          var isOpen = mobileDrawer.classList.toggle('open');
+          mobileToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+        var drawerLinks = mobileDrawer.querySelectorAll('.drawer-link');
+        for (var d = 0; d < drawerLinks.length; d++) {
+          drawerLinks[d].addEventListener('click', function () {
+            mobileDrawer.classList.remove('open');
+            mobileToggle.setAttribute('aria-expanded', 'false');
+          });
+        }
+      }
+
+      // -----------------------------------------------------------------------
+      // 5. 360° INFLUENCER MARKETING ECOSYSTEM TABS
+      // -----------------------------------------------------------------------
+      var archTabBtns = document.querySelectorAll('.arch-tab-btn');
+      var archPanels = document.querySelectorAll('.arch-panel');
+
+      for (var t = 0; t < archTabBtns.length; t++) {
+        archTabBtns[t].addEventListener('click', function () {
+          var targetKey = this.getAttribute('data-arch');
+          for (var j = 0; j < archTabBtns.length; j++) {
+            archTabBtns[j].classList.remove('active');
+          }
+          for (var k = 0; k < archPanels.length; k++) {
+            archPanels[k].classList.remove('active');
+          }
+          this.classList.add('active');
+          var targetPanel = document.getElementById('arch-' + targetKey);
+          if (targetPanel) targetPanel.classList.add('active');
+        });
+      }
+
+      // -----------------------------------------------------------------------
+      // 6. 14+ INDIAN & GLOBAL LANGUAGES MATRIX
+      // -----------------------------------------------------------------------
+      var LANGUAGES = [
+        { code: 'HI', name: 'Hindi', native: 'हिन्दी', creators: '420+ Creators', hubs: 'Delhi NCR, Lucknow, Jaipur, Bhopal, Indore, Patna', insight: 'Dominates pan-India mass FMCG, fintech, EdTech, and household D2C adoption with high emotional trust.' },
+        { code: 'HG', name: 'Hinglish', native: 'हिंग्लिश', creators: '380+ Creators', hubs: 'Mumbai, Bengaluru, Gurugram, Pune, Hyderabad', insight: 'The #1 high-converting urban lifestyle & tech language driving premium D2C checkouts and viral Reels.' },
+        { code: 'TA', name: 'Tamil', native: 'தமிழ்', creators: '115+ Creators', hubs: 'Chennai, Coimbatore, Madurai, Trichy', insight: 'Exceptionally loyal creator communities with industry-leading watch times across YouTube and Instagram.' },
+        { code: 'TE', name: 'Telugu', native: 'తెలుగు', creators: '110+ Creators', hubs: 'Hyderabad, Visakhapatnam, Vijayawada', insight: 'Explosive entertainment, tech, and lifestyle engagement across Telangana and Andhra Pradesh.' },
+        { code: 'MR', name: 'Marathi', native: 'मराठी', creators: '95+ Creators', hubs: 'Mumbai, Pune, Nagpur, Nashik', insight: 'High-trust regional storytelling unlocking deep family conversion across Maharashtra’s affluent Tier-1 & Tier-2 hubs.' },
+        { code: 'BN', name: 'Bengali', native: 'বাংলা', creators: '85+ Creators', hubs: 'Kolkata, Siliguri, Durgapur, Howrah', insight: 'Rich cultural, beauty, fashion, and literary creator ecosystem with massive festive Pujo surges.' },
+        { code: 'GU', name: 'Gujarati', native: 'ગુજરાતી', creators: '75+ Creators', hubs: 'Ahmedabad, Surat, Vadodara, Rajkot', insight: 'Entrepreneurial and high-AOV consumer cohorts ideal for finance, food, jewelry, and lifestyle brands.' },
+        { code: 'KN', name: 'Kannada', native: 'ಕನ್ನಡ', creators: '70+ Creators', hubs: 'Bengaluru, Mysuru, Mangaluru, Hubballi', insight: 'Blends urban tech-savvy early adopters with proud regional cultural storytelling across Karnataka.' },
+        { code: 'ML', name: 'Malayalam', native: 'മലയാളം', creators: '65+ Creators', hubs: 'Kochi, Thiruvananthapuram, Kozhikode, Thrissur', insight: 'Highest engagement-to-follower ratio in South India across automotive, tech, beauty, and global NRI audiences.' },
+        { code: 'PA', name: 'Punjabi', native: 'ਪੰਜਾਬੀ', creators: '80+ Creators', hubs: 'Chandigarh, Ludhiana, Amritsar, Jalandhar + Diaspora', insight: 'Global cultural powerhouse spanning North India, Canada, UK, and Australia for music, fashion, and luxury.' },
+        { code: 'BHO', name: 'Bhojpuri', native: 'भोजपुरी', creators: '60+ Creators', hubs: 'Patna, Varanasi, Gorakhpur, Ranchi', insight: 'Massive short-video view velocity across Bihar and Eastern UP with low CPMs and rapid mass awareness.' },
+        { code: 'OR', name: 'Odia', native: 'ଓଡ଼ିଆ', creators: '45+ Creators', hubs: 'Bhubaneswar, Cuttack, Rourkela', insight: 'Fast-rising e-commerce market where native Odia creators deliver high share-of-voice with zero ad fatigue.' },
+        { code: 'AS', name: 'Assamese', native: 'অসমীয়া', creators: '40+ Creators', hubs: 'Guwahati, Dibrugarh, Silchar, Jorhat', insight: 'Gateway to North-East India’s fashion-forward youth and high-engagement beauty & lifestyle communities.' },
+        { code: 'EN', name: 'English', native: 'Global EN', creators: '210+ Creators', hubs: 'Mumbai, Bengaluru, Delhi, Dubai, London, Singapore', insight: 'B2B SaaS, luxury horology, luxury hospitality, and cross-border global creator campaigns.' }
+      ];
+
+      var selectedLangIndex = 0;
+      var langGridEl = document.getElementById('lang-universe-grid');
+      var langBannerEl = document.getElementById('lang-intel-banner');
+      var langNodeEls = [];
+
+      function updateLanguageBanner() {
+        if (!langBannerEl) return;
+        for (var j = 0; j < langNodeEls.length; j++) {
+          langNodeEls[j].classList.toggle('active', j === selectedLangIndex);
+        }
+        var activeLang = LANGUAGES[selectedLangIndex];
+        langBannerEl.innerHTML =
+          '<div style="max-width:760px;">' +
+            '<div style="font-size:0.74rem;font-weight:800;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold-champagne);">' +
+              activeLang.name + ' (' + activeLang.native + ') &bull; ' + activeLang.creators +
+            '</div>' +
+            '<h3 class="serif-display" style="font-size:1.35rem;font-weight:700;color:var(--text-white);margin-top:0.35rem;">' +
+              'Key Hubs: ' + activeLang.hubs +
+            '</h3>' +
+            '<p style="font-size:0.93rem;color:var(--text-silver);margin-top:0.4rem;">' + activeLang.insight + '</p>' +
+          '</div>' +
+          '<a href="#contact" class="btn btn-gold">Deploy ' + activeLang.name + ' Creators &rarr;</a>';
+      }
+
+      if (langGridEl) {
+        var langHtml = '';
+        for (var i = 0; i < LANGUAGES.length; i++) {
+          var item = LANGUAGES[i];
+          var activeCls = i === selectedLangIndex ? ' active' : '';
+          langHtml += '<button type="button" class="lang-node' + activeCls + '" data-lang-idx="' + i + '">' +
+                        '<div class="lang-script">' + item.native + '</div>' +
+                        '<div class="lang-title">' + item.name + '</div>' +
+                        '<div class="lang-pool">' + item.creators + '</div>' +
+                      '</button>';
+        }
+        langGridEl.innerHTML = langHtml;
+        langNodeEls = langGridEl.querySelectorAll('.lang-node');
+        langGridEl.addEventListener('click', function (e) {
+          var btn = e.target.closest('.lang-node');
+          if (!btn) return;
+          selectedLangIndex = parseInt(btn.getAttribute('data-lang-idx'), 10);
+          updateLanguageBanner();
+        });
+        updateLanguageBanner();
+      }
+
+      // -----------------------------------------------------------------------
+      // 7. 8-BRAND CAMPAIGN PLAYBOOKS SLIDE DECK
+      // -----------------------------------------------------------------------
+      var PLAYBOOKS = [
+        {
+          brand: 'boAt Lifestyle',
+          sector: 'Consumer Audio & Wearables',
+          gambit: 'The Knight Fork Play',
+          piece: '&#9822;',
+          format: '120+ Gaming, Fitness & Tech Reels + YouTube Shorts',
+          title: 'Dominating Gen-Z Drop Culture Across Tier-1 & Tier-2 Cities',
+          summary: 'Synchronized multi-creator unboxing waves paired with high-energy gaming and gym creators, driving massive launch-day search volume and direct D2C cart conversions.',
+          languages: ['Hinglish', 'Hindi', 'Tamil', 'Telugu', 'Punjabi'],
+          m1Val: '18.4M+', m1Lbl: 'Launch Views',
+          m2Val: '6.8X', m2Lbl: 'Attributed ROAS',
+          m3Val: '42%', m3Lbl: 'Lower CPA vs Ads'
+        },
+        {
+          brand: 'Mamaearth',
+          sector: 'D2C Personal Care & Beauty',
+          gambit: 'The Queen’s Vernacular Wave',
+          piece: '&#9813;',
+          format: '250+ Regional Mom & Skincare Creators + Coupon Attribution',
+          title: 'Scaling Household Trust Across 9 Regional Bharat Languages',
+          summary: 'Authentic ingredient-led storytelling by trusted regional skincare and parenting creators with personalized discount codes for verifiable first-order acquisition.',
+          languages: ['Hindi', 'Marathi', 'Bengali', 'Tamil', 'Gujarati', 'Kannada'],
+          m1Val: '24.0M+', m1Lbl: 'Vernacular Reach',
+          m2Val: '7.4X', m2Lbl: 'Coupon Code ROI',
+          m3Val: '9.1%', m3Lbl: 'Avg Save & Share Rate'
+        },
+        {
+          brand: 'Zepto',
+          sector: '10-Minute Quick Commerce',
+          gambit: 'The Blitzkrieg Opening',
+          piece: '&#9820;',
+          format: 'Hyper-Local City Creators + Topical Meme Seeding',
+          title: 'Turning Midnight Cravings & Festive Urgency into Instant Orders',
+          summary: 'Geo-targeted micro-creators across Mumbai, Bengaluru, Delhi NCR, and Hyderabad showcasing real-time 10-minute doorstep deliveries during cricket and festive peaks.',
+          languages: ['Hinglish', 'Hindi', 'Marathi', 'Kannada', 'Telugu'],
+          m1Val: '14.2M+', m1Lbl: 'Hyper-Local Views',
+          m2Val: '3.2X', m2Lbl: 'App Install Surge',
+          m3Val: '7.1X', m3Lbl: 'First-Order Value'
+        },
+        {
+          brand: 'Nykaa',
+          sector: 'Omnichannel Beauty & Luxury',
+          gambit: 'The Royal Pink Tentpole',
+          piece: '&#9812;',
+          format: 'Macro Beauty Editors + Live Commerce Masterclasses',
+          title: 'High-Intent Sale Hauls & Shade-Finder Tutorials That Convert',
+          summary: 'Curated GRWM (Get Ready With Me) funnels and live shopping broadcasts led by India’s top beauty authorities to maximize multi-item basket sizes.',
+          languages: ['English', 'Hinglish', 'Hindi', 'Bengali', 'Malayalam'],
+          m1Val: '21.5M+', m1Lbl: 'Tutorial Views',
+          m2Val: '7.9X', m2Lbl: 'Sale Event ROAS',
+          m3Val: '68K+', m3Lbl: 'Wishlist Saves'
+        },
+        {
+          brand: 'CRED',
+          sector: 'Premium Fintech & Lifestyle',
+          gambit: 'The Grandmaster Hook',
+          piece: '&#9815;',
+          format: 'Witty Cinema-Grade Creators + LinkedIn & X Threads',
+          title: 'High-Trust Storytelling for India’s Top 1% Creditworthy Cohort',
+          summary: 'Deadpan comedic sketches and sharp personal-finance breakdowns engineered to drive high-intent credit score checks and curated rewards store redemptions.',
+          languages: ['English', 'Hinglish'],
+          m1Val: '11.8M+', m1Lbl: 'Affluent Reach',
+          m2Val: '6.9X', m2Lbl: 'Reward Store ROI',
+          m3Val: '54%', m3Lbl: '3-Sec Hook Hold'
+        },
+        {
+          brand: 'Lenskart',
+          sector: 'Omnichannel Eyewear Retail',
+          gambit: 'The Double-Bishop Pivot',
+          piece: '&#9815;',
+          format: 'Fashion Styling Reels + Store Walk-In Geo-Funnels',
+          title: 'Bridging Digital Style Discovery with Retail Store Footfall',
+          summary: 'Face-shape styling guides by fashion and tech creators paired with location-tagged store try-on challenges across 40+ Indian cities.',
+          languages: ['Hindi', 'Hinglish', 'Tamil', 'Telugu', 'Marathi', 'Punjabi'],
+          m1Val: '16.9M+', m1Lbl: 'Style Guide Views',
+          m2Val: '7.2X', m2Lbl: 'Omnichannel ROAS',
+          m3Val: '38%', m3Lbl: 'Store Footfall Lift'
+        },
+        {
+          brand: 'Myntra',
+          sector: 'Fashion & Lifestyle Marketplace',
+          gambit: 'The Coronation Runway',
+          piece: '&#9813;',
+          format: '300+ Fashion & Campus Creators + Spark Ads Whitelisting',
+          title: 'End-of-Reason Sale Lookbooks Powered by Creator Whitelisting',
+          summary: 'Turning top-performing organic creator outfit hauls into whitelisted Spark Ads with dynamic catalog links for sustained 7X ROAS across sale windows.',
+          languages: ['Hinglish', 'Hindi', 'Bengali', 'Tamil', 'Kannada', 'Assamese'],
+          m1Val: '29.0M+', m1Lbl: 'Lookbook Views',
+          m2Val: '8.1X', m2Lbl: 'Whitelisted ROAS',
+          m3Val: '112K+', m3Lbl: 'Direct Link Clicks'
+        },
+        {
+          brand: 'SUGAR Cosmetics',
+          sector: 'Bold Gen-Z Color Cosmetics',
+          gambit: 'The Checkmate Swatch',
+          piece: '&#9822;',
+          format: 'High-Retention Transformation Reels + College Campus Waves',
+          title: 'Viral Transfer-Proof Challenges Across Metro & Emerging Hubs',
+          summary: 'Bold visual hook tests and relatable office-to-party makeup transitions led by high-engagement micro and macro beauty creators.',
+          languages: ['Hinglish', 'Hindi', 'Marathi', 'Gujarati', 'Odia', 'Bhojpuri'],
+          m1Val: '15.6M+', m1Lbl: 'Challenge Views',
+          m2Val: '7.3X', m2Lbl: 'D2C Checkout ROI',
+          m3Val: '8.4%', m3Lbl: 'Engagement Rate'
+        }
+      ];
+
+      var activePlaybookIdx = 0;
+      var brandPillsEl = document.getElementById('brand-pills-row');
+      var slideCardEl = document.getElementById('playbook-slide-card');
+      var deckCounterEl = document.getElementById('deck-counter-text');
+      var prevDeckBtn = document.getElementById('deck-prev-btn');
+      var nextDeckBtn = document.getElementById('deck-next-btn');
+      var brandPillEls = [];
+
+      function updatePlaybookSlide() {
+        if (!slideCardEl) return;
+        for (var j = 0; j < brandPillEls.length; j++) {
+          brandPillEls[j].classList.toggle('active', j === activePlaybookIdx);
+        }
+
+        var pb = PLAYBOOKS[activePlaybookIdx];
+        var langHtml = '';
+        for (var l = 0; l < pb.languages.length; l++) {
+          langHtml += '<span>' + pb.languages[l] + '</span>';
+        }
+
+        slideCardEl.innerHTML =
+          '<div class="slide-left-dossier">' +
+            '<div class="slide-chess-watermark" aria-hidden="true">' + pb.piece + '</div>' +
+            '<div>' +
+              '<span class="slide-sector-badge">' + pb.sector + '</span>' +
+              '<h3 class="slide-brand-name">' + pb.brand + '</h3>' +
+              '<div class="slide-gambit-name">' + pb.gambit + '</div>' +
+            '</div>' +
+            '<div>' +
+              '<div style="font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-silver);">Target Language Orbit</div>' +
+              '<div class="slide-lang-chips">' + langHtml + '</div>' +
+            '</div>' +
+          '</div>' +
+          '<div class="slide-right-strategy">' +
+            '<div>' +
+              '<span class="slide-format-pill">' + pb.format + '</span>' +
+              '<h4 class="slide-title-main">' + pb.title + '</h4>' +
+              '<p class="slide-summary-text">' + pb.summary + '</p>' +
+            '</div>' +
+            '<div class="slide-metrics-trio">' +
+              '<div class="slide-metric-box">' +
+                '<div class="slide-metric-val">' + pb.m1Val + '</div>' +
+                '<div class="slide-metric-lbl">' + pb.m1Lbl + '</div>' +
+              '</div>' +
+              '<div class="slide-metric-box">' +
+                '<div class="slide-metric-val">' + pb.m2Val + '</div>' +
+                '<div class="slide-metric-lbl">' + pb.m2Lbl + '</div>' +
+              '</div>' +
+              '<div class="slide-metric-box">' +
+                '<div class="slide-metric-val">' + pb.m3Val + '</div>' +
+                '<div class="slide-metric-lbl">' + pb.m3Lbl + '</div>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+
+        if (deckCounterEl) {
+          var numStr = (activePlaybookIdx + 1 < 10 ? '0' : '') + (activePlaybookIdx + 1);
+          var totStr = (PLAYBOOKS.length < 10 ? '0' : '') + PLAYBOOKS.length;
+          deckCounterEl.textContent = 'Playbook ' + numStr + ' of ' + totStr + ' — ' + pb.brand;
+        }
+      }
+
+      if (brandPillsEl) {
+        var pillsHtml = '';
+        for (var i = 0; i < PLAYBOOKS.length; i++) {
+          var act = i === activePlaybookIdx ? ' active' : '';
+          pillsHtml += '<button type="button" class="brand-pill-btn' + act + '" data-pb-idx="' + i + '">' + PLAYBOOKS[i].brand + '</button>';
+        }
+        brandPillsEl.innerHTML = pillsHtml;
+        brandPillEls = brandPillsEl.querySelectorAll('.brand-pill-btn');
+        brandPillsEl.addEventListener('click', function (e) {
+          var btn = e.target.closest('.brand-pill-btn');
+          if (!btn) return;
+          activePlaybookIdx = parseInt(btn.getAttribute('data-pb-idx'), 10);
+          updatePlaybookSlide();
+        });
+        updatePlaybookSlide();
+      }
+
+      if (prevDeckBtn) {
+        prevDeckBtn.addEventListener('click', function () {
+          activePlaybookIdx = (activePlaybookIdx - 1 + PLAYBOOKS.length) % PLAYBOOKS.length;
+          updatePlaybookSlide();
+        });
+      }
+
+      if (nextDeckBtn) {
+        nextDeckBtn.addEventListener('click', function () {
+          activePlaybookIdx = (activePlaybookIdx + 1) % PLAYBOOKS.length;
+          updatePlaybookSlide();
+        });
+      }
+
+      document.addEventListener('keydown', function (e) {
+        if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT')) return;
+        if (e.key === 'ArrowLeft') {
+          activePlaybookIdx = (activePlaybookIdx - 1 + PLAYBOOKS.length) % PLAYBOOKS.length;
+          updatePlaybookSlide();
+        } else if (e.key === 'ArrowRight') {
+          activePlaybookIdx = (activePlaybookIdx + 1) % PLAYBOOKS.length;
+          updatePlaybookSlide();
+        }
+      });
+
+      // -----------------------------------------------------------------------
+      // 8. LIVE 7X CAMPAIGN ROI CALCULATOR
+      // -----------------------------------------------------------------------
+      var budgetSlider = document.getElementById('budget-range');
+      var budgetDisplay = document.getElementById('budget-value-display');
+      var tierButtons = document.querySelectorAll('.tier-choice-btn');
+      var estRoster = document.getElementById('est-roster');
+      var estRosterNote = document.getElementById('est-roster-note');
+      var estReach = document.getElementById('est-reach');
+      var estEngagement = document.getElementById('est-engagement');
+      var estErNote = document.getElementById('est-er-note');
+      var estMultiplier = document.getElementById('est-multiplier');
+      var sendBriefWaBtn = document.getElementById('send-brief-wa-btn');
+
+      var currentTier = 'balanced';
+      var TIER_MODELS = {
+        nanoMicro: {
+          label: 'Nano / Micro Swarm',
+          costPerCreator: 12500,
+          reachPerRupee: 6.4,
+          er: 0.068,
+          roas: 7.4,
+          note: 'High-volume hyper-local seeding',
+          erLabel: '~6.8% high peer-to-peer trust'
+        },
+        balanced: {
+          label: 'Balanced Hybrid',
+          costPerCreator: 22500,
+          reachPerRupee: 5.6,
+          er: 0.052,
+          roas: 7.0,
+          note: 'Balanced Micro + Macro mix',
+          erLabel: '~5.2% saves, shares & clicks'
+        },
+        macroMega: {
+          label: 'Macro / Mega Royal',
+          costPerCreator: 65000,
+          reachPerRupee: 4.8,
+          er: 0.039,
+          roas: 6.6,
+          note: 'Marquee category authority stars',
+          erLabel: '~3.9% massive category reach'
+        }
+      };
+
+      function formatINR(num) {
+        return '₹' + Math.round(num).toLocaleString('en-IN');
+      }
+
+      function formatCompact(num) {
+        if (num >= 1000000) return (num / 1000000).toFixed(2) + 'M+';
+        if (num >= 1000) return Math.round(num / 1000) + 'K+';
+        return String(Math.round(num));
+      }
+
+      function updateEstimator() {
+        if (!budgetSlider) return;
+        var budget = parseInt(budgetSlider.value, 10) || 500000;
+        var model = TIER_MODELS[currentTier];
+
+        var creators = Math.max(4, Math.round(budget / model.costPerCreator));
+        var reach = budget * model.reachPerRupee;
+        var engagements = reach * model.er;
+
+        if (budgetDisplay) budgetDisplay.textContent = formatINR(budget);
+        if (estRoster) estRoster.textContent = creators + ' Creators';
+        if (estRosterNote) estRosterNote.textContent = model.note;
+        if (estReach) estReach.textContent = formatCompact(reach);
+        if (estEngagement) estEngagement.textContent = formatCompact(engagements);
+        if (estErNote) estErNote.textContent = model.erLabel;
+        if (estMultiplier) estMultiplier.textContent = model.roas.toFixed(1) + 'X ROAS';
+
+        if (sendBriefWaBtn) {
+          var waText =
+            'Hi Gravity 7X, I modeled a campaign on your 7X ROI Calculator:\n' +
+            '• Investment: ' + formatINR(budget) + '\n' +
+            '• Tier Formation: ' + model.label + ' (~' + creators + ' Creators)\n' +
+            '• Projected Reach: ' + formatCompact(reach) + '\n' +
+            '• Target Multiplier: ' + model.roas.toFixed(1) + 'X ROAS';
+          sendBriefWaBtn.href = 'https://wa.me/918521422294?text=' + encodeURIComponent(waText);
+        }
+      }
+
+      if (budgetSlider) {
+        budgetSlider.addEventListener('input', updateEstimator);
+      }
+
+      for (var tb = 0; tb < tierButtons.length; tb++) {
+        tierButtons[tb].addEventListener('click', function () {
+          currentTier = this.getAttribute('data-tier');
+          for (var x = 0; x < tierButtons.length; x++) {
+            tierButtons[x].classList.remove('active');
+          }
+          this.classList.add('active');
+          updateEstimator();
+        });
+      }
+
+      updateEstimator();
+
+      // -----------------------------------------------------------------------
+      // 9. INTERACTIVE CAMPAIGN BRIEF DISPATCH (WHATSAPP & GMAIL)
+      // -----------------------------------------------------------------------
+      var briefForm = document.getElementById('campaign-brief-form');
+      var selectedRoute = 'whatsapp';
+
+      var routeBtns = document.querySelectorAll('.route-submit-btn');
+      for (var rb = 0; rb < routeBtns.length; rb++) {
+        routeBtns[rb].addEventListener('click', function () {
+          selectedRoute = this.getAttribute('data-route') || 'whatsapp';
+        });
+      }
+
+      if (briefForm) {
+        briefForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var brandInput = document.getElementById('brief-brand');
+          var brandName = brandInput ? brandInput.value.trim() : '';
+          if (!brandName) {
+            showToast('Please enter your Brand Name first.');
+            if (brandInput) brandInput.focus();
+            return;
+          }
+
+          var goal = document.getElementById('brief-goal').value;
+          var lang = document.getElementById('brief-language').value;
+          var budget = document.getElementById('brief-budget').value;
+          var notes = document.getElementById('brief-notes').value.trim();
+
+          var messageBody =
+            'GRAVITY 7X — CAMPAIGN BRIEF\n' +
+            '----------------------------\n' +
+            'Brand Name: ' + brandName + '\n' +
+            'Campaign Goal: ' + goal + '\n' +
+            'Language Universe: ' + lang + '\n' +
+            'Estimated Budget: ' + budget + '\n' +
+            (notes ? 'Notes: ' + notes + '\n' : '') +
+            '----------------------------\n' +
+            'Sent via Gravity 7X Command Hub';
+
+          if (selectedRoute === 'email') {
+            var subject = 'Campaign Brief: ' + brandName + ' — Gravity 7X';
+            window.location.href = 'mailto:gravity7x.in@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(messageBody);
+            showToast('Opening Gmail with your Gravity 7X brief...');
+          } else {
+            window.open('https://wa.me/918521422294?text=' + encodeURIComponent(messageBody), '_blank', 'noopener,noreferrer');
+            showToast('Dispatching brief to Gravity 7X WhatsApp (+91 85214 22294)...');
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
